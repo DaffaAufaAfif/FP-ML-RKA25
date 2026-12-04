@@ -1,0 +1,16 @@
+fitur,pearson_r,spearman_rho,abs_spearman
+wind_direction_mean,0.0853,0.0843,0.0843
+lon,-0.0751,-0.0655,0.0655
+wind_speed_max,0.0717,0.0594,0.0594
+solar_radiation_mean,0.046,0.0522,0.0522
+dewpoint_mean,-0.0453,-0.0484,0.0484
+pressure_mean,-0.0101,-0.0442,0.0442
+temp_mean,-0.0517,-0.041,0.041
+daynight_N,-0.0118,-0.0363,0.0363
+temp_range,0.0207,0.0295,0.0295
+fire_weather_index,0.0323,0.0275,0.0275
+humidity_min,-0.0261,-0.026,0.026
+lat,0.1118,0.0231,0.0231
+cloud_cover_mean,-0.0238,-0.0202,0.0202
+evapotranspiration_total,0.0235,0.0191,0.0191
+wind_direction_std,-0.0181,-0.0097,0.0097

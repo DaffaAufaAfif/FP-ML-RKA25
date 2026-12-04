@@ -1,0 +1,6 @@
+metrik,nilai
+jumlah sel grid 5x5 unik,640.0
+baris/sel: mean,185.72
+baris/sel: median,29.0
+baris/sel: max,3062.0
+sel dengan < 5 baris,127.0

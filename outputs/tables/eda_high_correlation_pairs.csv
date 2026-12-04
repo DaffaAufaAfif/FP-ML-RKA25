@@ -1,0 +1,3 @@
+fitur_1,fitur_2,spearman_rho
+fire_weather_index,evapotranspiration_total,0.894
+fire_weather_index,humidity_min,-0.8505

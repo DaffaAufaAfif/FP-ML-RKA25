@@ -1,0 +1,5 @@
+anomali,jumlah,contoh_nilai
+fire_weather_index < 0,199,-16.923296682098766
+solar_radiation_mean == 0,6,0.0
+temp_mean ekstrem (<0.1% / >99.9%),238,-49.054
+pressure_mean ekstrem (<0.1% / >99.9%),238,589.642

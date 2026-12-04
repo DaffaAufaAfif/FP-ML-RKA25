@@ -1,0 +1,5 @@
+varian_fitur,jumlah_fitur,dibuang/diganti
+FEATURES_BASE,15,-
+FEATURES_NO_DAYNIGHT,14,daynight_N
+FEATURES_NO_COORDS,13,"lat, lon"
+FEATURES_WINDCYC,16,wind_direction_mean -> sin/cos

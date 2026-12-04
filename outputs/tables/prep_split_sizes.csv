@@ -1,0 +1,5 @@
+himpunan,n_baris,prop_occured_%,prop_malam_%
+train (80%),95086,50.02,14.963
+test (20%),23772,50.017,14.963
+Stage 2 train,47525,100.0,4.503
+Stage 2 test,11874,100.0,4.48

@@ -1,0 +1,6 @@
+skema,fold,n_train,n_val,n_geo_groups_val,prop_occured_val_%,prop_malam_val_%
+Stage 1 Stratified (train),1,76068,19018,523,50.021,14.965
+Stage 1 Stratified (train),2,76069,19017,507,50.018,14.96
+Stage 1 Stratified (train),3,76069,19017,517,50.018,14.966
+Stage 1 Stratified (train),4,76069,19017,517,50.018,14.966
+Stage 1 Stratified (train),5,76069,19017,524,50.024,14.96

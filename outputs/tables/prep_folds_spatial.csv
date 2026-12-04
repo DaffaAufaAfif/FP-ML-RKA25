@@ -1,0 +1,6 @@
+skema,fold,n_train,n_val,n_geo_groups_val,prop_occured_val_%,prop_malam_val_%
+Spatial GroupKFold (train),1,76068,19018,126,50.047,12.22
+Spatial GroupKFold (train),2,76069,19017,125,49.982,18.094
+Spatial GroupKFold (train),3,76069,19017,125,49.945,16.138
+Spatial GroupKFold (train),4,76069,19017,125,50.765,15.018
+Spatial GroupKFold (train),5,76069,19017,125,49.361,13.346

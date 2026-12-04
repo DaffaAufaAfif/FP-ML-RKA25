@@ -1,0 +1,7 @@
+assert,status,nilai
+1. no target leakage,PASS,occured/frp tidak ada di semua varian fitur
+2. train ∩ test = 0,PASS,0 irisan
+3. selisih proporsi train-test < 0.5 pp,PASS,occured 0.0032 pp; daynight 0.0003 pp
+4. Stage 2 100% occured==1 & frp>0,PASS,"train=47525, test=11874"
+5. spatial group no overlap (5 fold),PASS,"overlap per fold=[0, 0, 0, 0, 0]"
+6. FEATURES_BASE==15 & no NaN/Inf,PASS,"n_fitur=15, NaN/Inf=0"

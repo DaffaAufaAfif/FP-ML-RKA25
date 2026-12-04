@@ -1,0 +1,9 @@
+masalah,keputusan,alasan
+frp terisi pada occured==0 (59.398 baris),frp & occured dilarang jadi fitur Stage 1; panggil assert_no_leakage,mencegah target leakage
+53 baris occured==1 & frp==0,Stage 2 hanya pada (occured==1 & frp>0); E2E kecualikan untuk error MW,sesuai ProposalAwal & log1p(frp) tidak terdefinisi untuk 0 yang valid
+frp sangat right-skewed (skew 4.98),target Stage 2 z=log1p(frp); back-transform expm1,"menstabilkan varians, skew turun ke 1.04"
+daynight_N dominan (Spearman -0.2934),evaluasi malam terpisah + ablation FEATURES_NO_DAYNIGHT,mengukur dampak artefak konstruksi dataset
+risiko spatial leakage (cakupan global),Spatial GroupKFold 5° + ablation FEATURES_NO_COORDS,validasi generalisasi spasial
+fire_weather_index < 0 (199 baris),tidak dihapus; uji FWI clip>=0 sebagai ablation,"mempertahankan data, mengevaluasi dampak anomali"
+wind_direction_mean melingkar,uji varian FEATURES_WINDCYC (sin/cos),encoding sirkular lebih tepat
+Sinyal linear Stage 2 lemah (|rho|<=0.10),bandingkan 5 model; ekspektasi R2 rendah dicatat sebagai temuan,bukan bug; hindari menambah fitur bocoran

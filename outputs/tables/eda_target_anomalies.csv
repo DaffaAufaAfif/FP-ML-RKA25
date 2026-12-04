@@ -1,0 +1,7 @@
+metrik,nilai
+occured==1 & frp==0,53.0
+frp==0 (total),61.0
+occured==0 & frp>0,59398.0
+n Stage 2 (occured==1 & frp>0),59399.0
+frp min Stage 2,0.2
+frp max Stage 2,1056.15

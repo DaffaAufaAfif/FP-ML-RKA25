@@ -1,0 +1,6 @@
+skema,fold,n_train,n_val,n_geo_groups_val,prop_occured_val_%,prop_malam_val_%
+Stage 2 Synced (subset),1,38016,9509,417,100.0,4.512
+Stage 2 Synced (subset),2,38022,9503,430,100.0,4.504
+Stage 2 Synced (subset),3,38023,9502,416,100.0,4.494
+Stage 2 Synced (subset),4,38020,9505,430,100.0,4.503
+Stage 2 Synced (subset),5,38019,9506,443,100.0,4.502
