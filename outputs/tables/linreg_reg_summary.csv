@@ -1,0 +1,2 @@
+Model,Features,Strat_5F_RMSLE,Spatial_5F_RMSLE,Holdout_RMSLE,Smearing_s_hat,MdAE_MW,MAE_MW_med,MAE_MW_smear,Spearman_rho,R2_log1p,RMSE_MW_diag,Fit_Time_s,Latency_ms_1k
+Linear/Ridge Regression,FEATURES_BASE (15),0.7588 +/- 0.0052,0.7637 +/- 0.0029,0.7615,1.4353,7.92,17.86,20.73,0.2269,0.0706,39.83,0.35,2.87

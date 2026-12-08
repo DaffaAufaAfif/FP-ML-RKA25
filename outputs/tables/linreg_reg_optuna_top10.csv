@@ -1,0 +1,11 @@
+number,value,params_alpha,params_expansion,params_interaction_only,params_n_knots
+11,0.75879,15.28987,poly2,False,
+8,0.75879,79.32745,poly2,False,
+10,0.75879,12.1089,poly2,False,
+14,0.75879,9.32163,poly2,False,
+18,0.7588,5.06152,poly2,False,
+12,0.75881,1.20891,poly2,False,
+13,0.75881,188.54907,poly2,False,
+17,0.75881,0.1635,poly2,False,
+1,0.75881,0.02143,poly2,False,
+0,0.75904,148.4607,spline,,6.0
