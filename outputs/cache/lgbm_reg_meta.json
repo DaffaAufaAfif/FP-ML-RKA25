@@ -1,0 +1,62 @@
+{
+  "model_name": "LightGBM",
+  "task": "stage2_conditional_regression",
+  "objective": "huber",
+  "target_transform": "log1p",
+  "inverse_transform_median": "max(0, expm1(z))",
+  "inverse_transform_mean": "max(0, smearing_s_hat * exp(z) - 1)",
+  "features": [
+    "daynight_N",
+    "lat",
+    "lon",
+    "fire_weather_index",
+    "pressure_mean",
+    "wind_direction_mean",
+    "wind_direction_std",
+    "solar_radiation_mean",
+    "dewpoint_mean",
+    "cloud_cover_mean",
+    "evapotranspiration_total",
+    "humidity_min",
+    "temp_mean",
+    "temp_range",
+    "wind_speed_max"
+  ],
+  "seed": 42,
+  "best_params": {
+    "alpha": 1.8799948177616097,
+    "learning_rate": 0.03599263446900446,
+    "num_leaves": 107,
+    "min_child_samples": 102,
+    "subsample": 0.9407584327321221,
+    "colsample_bytree": 0.7533965849002741,
+    "reg_alpha": 5.508211310027819,
+    "reg_lambda": 0.5001173533215343,
+    "subsample_freq": 1
+  },
+  "n_estimators": 258,
+  "smearing_s_hat": 1.4004730426809717,
+  "strat_cv_rmsle_mean": 0.7367805965639066,
+  "strat_cv_rmsle_std": 0.005198093729052776,
+  "spatial_cv_rmsle_mean": 0.7527339598752074,
+  "spatial_cv_rmsle_std": 0.003682140645425244,
+  "test_metrics": {
+    "RMSLE": 0.7379220436717809,
+    "MdAE_MW": 7.533634968880223,
+    "MAE_MW_med": 17.472756124350113,
+    "MAE_MW_smear": 19.919917928241293,
+    "Spearman_rho": 0.30241477676983164,
+    "R2_log1p": 0.12736757468907667,
+    "RMSE_MW_diag": 39.006685831727715,
+    "Fit_Time_s": 0.869,
+    "Inf_Latency_ms_1k": 9.588,
+    "n_estimators": 258
+  },
+  "top5_shap_features": [
+    "lat",
+    "lon",
+    "pressure_mean",
+    "daynight_N",
+    "fire_weather_index"
+  ]
+}

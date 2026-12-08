@@ -1,0 +1,2 @@
+Model,Features,Strat_5F_RMSLE,Spatial_5F_RMSLE,Holdout_RMSLE,Smearing_s_hat,MdAE_MW,MAE_MW_med,MAE_MW_smear,Spearman_rho,R2_log1p,RMSE_MW_diag,Fit_Time_s,Latency_ms_1k
+LightGBM (Huber),FEATURES_BASE (15),0.7368 +/- 0.0052,0.7527 +/- 0.0037,0.7379,1.4005,7.53,17.47,19.92,0.3024,0.1274,39.01,0.87,9.59

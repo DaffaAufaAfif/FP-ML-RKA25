@@ -1,0 +1,4 @@
+Zona_Lintang,N_Sampel,Median_FRP_MW,RMSLE,MdAE_MW,MAE_MW_med,Spearman_rho,R2_log1p
+Tropis (|lat|<=23.5),9270,14.7,0.7102,6.99,15.01,0.2514,0.0856
+Subtropis/Temp (23.5-50),1305,16.97,0.7772,8.75,20.31,0.3245,0.1345
+Boreal (|lat|>50),1299,20.7,0.8781,13.57,32.19,0.3929,0.155
