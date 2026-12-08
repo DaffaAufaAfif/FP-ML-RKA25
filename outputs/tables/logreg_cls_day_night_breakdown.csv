@@ -1,0 +1,4 @@
+Subset,N_Sampel,Prop_Positif_%,ROC_AUC,PR_AUC,Brier,F1_at_050,Recall_at_tauF2,Precision_at_tauF2,F1_at_tauF2,F2_at_tauF2
+Semua (All Test),23772,50.02,0.6942,0.6639,0.2175,0.6682,0.9791,0.5472,0.702,0.8456
+Siang (daynight_N=0),20215,56.17,0.6227,0.6698,0.2346,0.6822,0.9997,0.5621,0.7196,0.865
+Malam (daynight_N=1),3557,15.04,0.6935,0.2824,0.1202,0.0037,0.5421,0.2688,0.3594,0.4505

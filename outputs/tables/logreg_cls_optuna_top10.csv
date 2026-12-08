@@ -1,0 +1,11 @@
+number,value,params_C,params_class_weight,params_expansion,params_interaction_only,params_n_knots
+5,0.7011,7.28665,,spline,,4.0
+0,0.70108,0.84718,,spline,,4.0
+12,0.70107,3.13034,balanced,spline,,4.0
+11,0.70106,6.16443,,spline,,4.0
+13,0.70105,0.36426,balanced,spline,,4.0
+7,0.701,0.1203,,poly2,False,
+8,0.701,0.24638,,poly2,False,
+4,0.70099,0.11401,,poly2,False,
+2,0.70089,0.00534,balanced,poly2,False,
+1,0.70076,0.25378,,spline,,6.0
