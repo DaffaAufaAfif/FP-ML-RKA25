@@ -1,0 +1,44 @@
+{
+  "model_name": "RandomForest",
+  "task": "stage2_regression",
+  "features": [
+    "daynight_N",
+    "lat",
+    "lon",
+    "fire_weather_index",
+    "pressure_mean",
+    "wind_direction_mean",
+    "wind_direction_std",
+    "solar_radiation_mean",
+    "dewpoint_mean",
+    "cloud_cover_mean",
+    "evapotranspiration_total",
+    "humidity_min",
+    "temp_mean",
+    "temp_range",
+    "wind_speed_max"
+  ],
+  "seed": 42,
+  "best_params": {
+    "max_depth": 25,
+    "min_samples_leaf": 8,
+    "min_samples_split": 6,
+    "max_features": 0.6201291619498992,
+    "max_samples": 0.7598894030412573,
+    "n_estimators": 250
+  },
+  "holdout_smearing_s": 1.3827560817544513,
+  "strat_cv_rmsle_mean": 0.7317839727197215,
+  "strat_cv_rmsle_std": 0.004142928265873532,
+  "spatial_cv_rmsle_mean": 0.7541187831132822,
+  "spatial_cv_rmsle_std": 0.0051226857010052375,
+  "test_metrics": {
+    "RMSLE": 0.7316676069864113,
+    "MdAE_MW": 7.534616834861374,
+    "MAE_MW_med": 17.38780890957086,
+    "Spearman_rho": 0.3272618288872582,
+    "R2_log1p": 0.14209730053430847,
+    "RMSE_MW_diag": 38.718355258702836,
+    "MAE_MW_smear": 19.763067784940564
+  }
+}
