@@ -1,6 +1,6 @@
 """Preprocessing: geo group, wind cyclic, split, fold CV, dan pipeline sklearn.
 
-Semua logika yang dipakai lebih dari satu notebook berada di sini (PLAN §3).
+Semua logika yang dipakai lebih dari satu notebook berada di sini.
 Indeks fold disimpan sebagai posisi baris (0-based) ke dalam DataFrame yang
 bersangkutan agar deterministik dan mudah dimuat ulang.
 """
