@@ -1,0 +1,16 @@
+Fitur,MDI_Importance,Perm_AUC_Mean,Perm_AUC_Std
+daynight_N,0.14356,0.12925,0.00717
+lat,0.08553,0.04246,0.00104
+lon,0.0787,0.0324,0.00363
+cloud_cover_mean,0.0613,0.01288,0.00147
+fire_weather_index,0.07157,0.01235,0.00116
+solar_radiation_mean,0.06375,0.01112,0.00156
+dewpoint_mean,0.06147,0.00938,0.0019
+temp_mean,0.05949,0.00769,0.0007
+evapotranspiration_total,0.05717,0.00714,0.00117
+pressure_mean,0.06036,0.00692,0.00112
+temp_range,0.05092,0.00636,0.00112
+wind_direction_mean,0.06014,0.00564,0.00132
+wind_speed_max,0.05161,0.00518,0.00133
+humidity_min,0.03653,0.00443,0.00114
+wind_direction_std,0.0579,0.00407,0.00193
