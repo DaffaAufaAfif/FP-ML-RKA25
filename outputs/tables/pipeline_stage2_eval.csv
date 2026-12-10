@@ -1,0 +1,6 @@
+Model,Status,RMSLE_Stage2,MAE_Stage2_MW,MdAE_Stage2_MW,Spearman_Stage2,R2_log1p_Stage2,RMSLE_E2E,MAE_E2E_MW,MdAE_E2E_MW,Spearman_E2E
+LightGBM,LOADED,0.744,17.936,7.76,0.3002,0.1249,1.8195,14.913,11.351,0.3652
+XGBoost,LOADED,0.7473,18.001,7.8,0.2877,0.1171,1.8221,14.976,11.339,0.3613
+Linear Regression (Ridge),LOADED,0.7679,18.329,8.102,0.2208,0.0678,1.832,15.123,11.49,0.3421
+Extra Trees,SKIPPED (latih di notebooks/regression_ExtraTrees.ipynb),,,,,,,,,
+Random Forest,SKIPPED (latih di notebooks/regression_RandomForest.ipynb),,,,,,,,,
