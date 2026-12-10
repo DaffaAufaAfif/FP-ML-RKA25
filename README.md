@@ -90,7 +90,7 @@ Kelima algoritma dibandingkan menggunakan dataset, pembagian data, dan metrik ev
 1. **Logistic Regression** — Model baseline interpretatif untuk menguji urgensi pendekatan non-linear di tengah korelasi lemah dan multikolinearitas tinggi.
 2. **Random Forest** — Mekanisme *bagging* memecah multikolinearitas cuaca, meredam *noise* label satelit, serta menjaga prediksi `frp` tetap stabil tanpa ekstrapolasi ekstrem.
 3. **XGBoost** — Pertumbuhan *depth-wise* dengan regularisasi L1/L2 menangkap interaksi cuaca-lokasi secara stabil sekaligus menahan *overfitting* koordinat dan *outlier* `frp`.
-4. **CatBoost** — *Oblivious trees* dan *Ordered Boosting* mencegah hafalan klaster spasial, meredam *noise* Stage 2, dan menghasilkan probabilitas *gating* paling terkalibrasi.
+4. **Extra Trees** — *Extremely Randomized Trees* memilih threshold split secara acak dan melatih tiap pohon pada seluruh data train, meredam varians/*noise* Stage 2 serta tetap ringan secara komputasi.
 5. **LightGBM** — Pohon *leaf-wise* berbasis histogram mempercepat *tuning*, tajam menangkap interaksi lokal spesifik, dan menjaga stabilitas distribusi *skewed* lewat *Huber loss*.
 
 ---

@@ -1,0 +1,16 @@
+feature,importance
+daynight_N,0.218506
+lat,0.071116
+lon,0.066716
+cloud_cover_mean,0.062858
+humidity_min,0.06228
+solar_radiation_mean,0.056703
+dewpoint_mean,0.055904
+fire_weather_index,0.055754
+evapotranspiration_total,0.054986
+temp_range,0.05306
+wind_direction_std,0.049891
+wind_speed_max,0.048674
+wind_direction_mean,0.048566
+temp_mean,0.047507
+pressure_mean,0.04748
