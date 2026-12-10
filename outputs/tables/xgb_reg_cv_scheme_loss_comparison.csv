@@ -1,0 +1,3 @@
+Loss,Strat_RMSLE,Strat_Std,Spatial_RMSLE,Spatial_Std,Spatial_Delta,Strat_MAE_MW_med,Strat_Spearman
+Squared Error (L2),0.7391,0.004,0.7599,0.0044,0.0208,17.6296,0.3038
+Pseudo-Huber (slope=1.0),0.7412,0.0049,0.7624,0.0039,0.0212,17.5264,0.3025

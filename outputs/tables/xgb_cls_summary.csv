@@ -1,0 +1,3 @@
+Model,Features,Strat_5F_AUC,Spatial_5F_AUC,Spatial_5F_Accuracy,Spatial_5F_F1,Spatial_5F_PR_AUC,Holdout_AUC,Holdout_PR_AUC,Holdout_Accuracy(@0.50),tau_F2*,Holdout_F2(@tauF2),Holdout_F1(@tauF2),Recall(@tauF2),Precision(@tauF2),tau_F1*,Holdout_F1(@tauF1),Holdout_F1(@0.50),Brier,LogLoss,Night_PR_AUC,Fit_Time_s,Latency_ms_1k
+XGBoost Baseline (tau=0.50),FEATURES_BASE (15),0.7200 +/- 0.0027,0.7020 +/- 0.0090,0.6403,0.6605,0.6745,0.7202,0.6899,0.6569,0.5,0.7209,0.6853,0.7468,0.6332,0.5,0.6853,0.6853,0.2099,0.604,0.4389,,
+XGBoost Tuned,FEATURES_BASE (15),0.7267 +/- 0.0022,0.7059 +/- 0.0083,0.6443,0.6655,0.679,0.7274,0.6972,0.6635,0.175,0.85,0.7081,0.9812,0.5539,0.37,0.7208,0.6907,0.2079,0.5994,0.4624,5.11,2.67

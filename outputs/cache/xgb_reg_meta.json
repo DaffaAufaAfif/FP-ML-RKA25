@@ -1,0 +1,67 @@
+{
+  "model_name": "XGBoost",
+  "task": "stage2_conditional_regression",
+  "objective": "reg:squarederror",
+  "target_transform": "log1p",
+  "inverse_transform_median": "max(0, expm1(z))",
+  "inverse_transform_mean": "max(0, smearing_s_hat * exp(z) - 1)",
+  "features": [
+    "daynight_N",
+    "lat",
+    "lon",
+    "fire_weather_index",
+    "pressure_mean",
+    "wind_direction_mean",
+    "wind_direction_std",
+    "solar_radiation_mean",
+    "dewpoint_mean",
+    "cloud_cover_mean",
+    "evapotranspiration_total",
+    "humidity_min",
+    "temp_mean",
+    "temp_range",
+    "wind_speed_max"
+  ],
+  "seed": 42,
+  "best_params": {
+    "learning_rate": 0.021243555714257758,
+    "max_depth": 10,
+    "min_child_weight": 9.373829760209418,
+    "subsample": 0.8750854500540797,
+    "colsample_bytree": 0.644994341667678,
+    "gamma": 0.08113956200328493,
+    "reg_alpha": 0.00499989307623667,
+    "reg_lambda": 0.8889684333228084
+  },
+  "n_estimators": 334,
+  "smearing_s_hat": 1.390097855378753,
+  "strat_cv_rmsle_mean": 0.734303523528364,
+  "strat_cv_rmsle_std": 0.004276249303874958,
+  "spatial_cv_rmsle_mean": 0.7536338684136323,
+  "spatial_cv_rmsle_std": 0.004326286250064191,
+  "test_metrics": {
+    "RMSLE": 0.7350014126937712,
+    "MdAE_MW": 7.522417282591218,
+    "MAE_MW_med": 17.41955503786732,
+    "MAE_MW_smear": 19.803557129519863,
+    "Spearman_rho": 0.309345146969132,
+    "R2_log1p": 0.13426151063725011,
+    "RMSE_MW_diag": 38.708920442195776
+  },
+  "baseline_test_metrics": {
+    "RMSLE": 0.7415964072237252,
+    "MdAE_MW": 7.626322323134287,
+    "MAE_MW_med": 17.545104379619083,
+    "MAE_MW_smear": 20.01880230239732,
+    "Spearman_rho": 0.29079733220020004,
+    "R2_log1p": 0.11865567455564907,
+    "RMSE_MW_diag": 38.8941965300584
+  },
+  "top5_shap_features": [
+    "lat",
+    "lon",
+    "pressure_mean",
+    "daynight_N",
+    "wind_direction_mean"
+  ]
+}
