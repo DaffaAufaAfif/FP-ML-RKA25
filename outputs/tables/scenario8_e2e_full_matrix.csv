@@ -1,0 +1,10 @@
+Stage1_Model,Stage2_Model,Pipeline,Threshold,Routed_Fire (%),RMSLE_E2E,MAE_E2E_MW,MdAE_E2E_MW,Spearman_E2E
+LightGBM,LightGBM,LightGBM -> LightGBM,0.5,57.95,1.7673,13.922,8.288,0.361
+LightGBM,XGBoost,LightGBM -> XGBoost,0.5,57.95,1.7688,13.961,8.331,0.3593
+LightGBM,Linear Regression (Ridge),LightGBM -> Linear Regression (Ridge),0.5,57.95,1.7718,14.026,8.534,0.3483
+XGBoost,LightGBM,XGBoost -> LightGBM,0.5,58.99,1.7803,14.039,8.542,0.3543
+XGBoost,XGBoost,XGBoost -> XGBoost,0.5,58.99,1.7818,14.079,8.591,0.3528
+XGBoost,Linear Regression (Ridge),XGBoost -> Linear Regression (Ridge),0.5,58.99,1.7853,14.153,8.778,0.3404
+Logistic Regression,LightGBM,Logistic Regression -> LightGBM,0.5,59.27,1.8284,14.299,9.03,0.3212
+Logistic Regression,XGBoost,Logistic Regression -> XGBoost,0.5,59.27,1.8305,14.348,9.103,0.319
+Logistic Regression,Linear Regression (Ridge),Logistic Regression -> Linear Regression (Ridge),0.5,59.27,1.84,14.506,9.289,0.3063
