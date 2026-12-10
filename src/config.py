@@ -80,12 +80,12 @@ BINARY_FEATURES = ["daynight_N"]
 # Metadata non-fitur yang tetap disimpan di parquet
 METADATA_COLS = [TARGET_CLS, TARGET_REG, "daynight_N", "geo_group"]
 
-MODEL_NAMES = ["logistic", "random_forest", "xgboost", "catboost", "lightgbm"]
+MODEL_NAMES = ["logistic", "random_forest", "xgboost", "extra_trees", "lightgbm"]
 MODEL_LABELS = {
     "logistic": "Logistic Regression",
     "random_forest": "Random Forest",
     "xgboost": "XGBoost",
-    "catboost": "CatBoost",
+    "extra_trees": "Extra Trees",
     "lightgbm": "LightGBM",
     "ridge": "Ridge Regression",
     "linear": "Linear Regression",

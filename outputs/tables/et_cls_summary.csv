@@ -1,0 +1,2 @@
+Model,Features,Strat_5F_AUC,Spatial_5F_AUC,Holdout_AUC,Holdout_PR_AUC,tau_F2*,Holdout_F2(@tauF2),Holdout_F1(@tauF2),Recall(@tauF2),Precision(@tauF2),tau_F1*,Holdout_F1(@tauF1),Holdout_F1(@0.50),Brier,LogLoss,Night_PR_AUC,Fit_Time_s,Latency_ms_1k
+Extra Trees,FEATURES_BASE (15),0.7328 +/- 0.0028,0.7057 +/- 0.0060,0.7359,0.7088,0.19,0.8511,0.7094,0.982,0.5552,0.38,0.7202,0.6888,0.2057,0.5948,0.4783,2.76,5.49

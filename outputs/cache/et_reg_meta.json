@@ -1,0 +1,94 @@
+{
+  "model_name": "ExtraTrees",
+  "task": "stage2_conditional_regression",
+  "target_transform": "log1p",
+  "inverse_transform_median": "max(0, expm1(z))",
+  "inverse_transform_mean": "max(0, smearing_s_hat * exp(z) - 1)",
+  "features": [
+    "daynight_N",
+    "lat",
+    "lon",
+    "fire_weather_index",
+    "pressure_mean",
+    "wind_direction_mean",
+    "wind_direction_std",
+    "solar_radiation_mean",
+    "dewpoint_mean",
+    "cloud_cover_mean",
+    "evapotranspiration_total",
+    "humidity_min",
+    "temp_mean",
+    "temp_range",
+    "wind_speed_max"
+  ],
+  "seed": 42,
+  "best_params": {
+    "n_estimators": 400,
+    "max_depth": 38,
+    "min_samples_split": 14,
+    "min_samples_leaf": 3,
+    "max_features": 0.6598140819891607,
+    "bootstrap": false
+  },
+  "smearing_s_hat": 1.382898310335279,
+  "strat_cv_rmsle_mean": 0.7302728452048374,
+  "strat_cv_rmsle_std": 0.00428590732359481,
+  "spatial_cv_rmsle_mean": 0.7518732538800272,
+  "spatial_cv_rmsle_std": 0.0034859748951457004,
+  "test_metrics": {
+    "RMSLE": 0.7294149555845741,
+    "MdAE_MW": 7.450412531123138,
+    "MAE_MW_med": 17.296843022481003,
+    "MAE_MW_smear": 19.634416110266024,
+    "Spearman_rho": 0.33029384095663034,
+    "R2_log1p": 0.14737177416935465,
+    "RMSE_MW_diag": 38.527653366852405,
+    "Fit_Time_s": 8.923,
+    "Inf_Latency_ms_1k": 26.102
+  },
+  "daynight_breakdown": [
+    {
+      "Subset": "Global (Semua)",
+      "N_Sampel": 11874,
+      "Median_FRP_MW": 15.33,
+      "RMSLE": 0.7294,
+      "MdAE_MW": 7.4504,
+      "MAE_MW_med": 17.2968,
+      "MAE_MW_smear": 19.6344,
+      "Spearman_rho": 0.3303,
+      "R2_log1p": 0.1474,
+      "RMSE_MW_diag": 38.5277
+    },
+    {
+      "Subset": "Siang (daynight_N=0)",
+      "N_Sampel": 11342,
+      "Median_FRP_MW": 15.39,
+      "RMSLE": 0.7294,
+      "MdAE_MW": 7.4983,
+      "MAE_MW_med": 17.346,
+      "MAE_MW_smear": 19.6719,
+      "Spearman_rho": 0.3271,
+      "R2_log1p": 0.145,
+      "RMSE_MW_diag": 38.4215
+    },
+    {
+      "Subset": "Malam (daynight_N=1)",
+      "N_Sampel": 532,
+      "Median_FRP_MW": 13.96,
+      "RMSLE": 0.7295,
+      "MdAE_MW": 6.7879,
+      "MAE_MW_med": 16.2499,
+      "MAE_MW_smear": 18.8346,
+      "Spearman_rho": 0.3588,
+      "R2_log1p": 0.1791,
+      "RMSE_MW_diag": 40.7258
+    }
+  ],
+  "top5_importance_features": [
+    "lat",
+    "lon",
+    "wind_direction_mean",
+    "pressure_mean",
+    "dewpoint_mean"
+  ]
+}
