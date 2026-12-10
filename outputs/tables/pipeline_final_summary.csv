@@ -1,4 +1,4 @@
 Stage,Best Model,Primary Metric,Secondary Metrics,Model Aktif / Total
-Stage 1 — Classification,LightGBM,ROC-AUC = 0.7282,"F1=0.7206, F2=0.8336, Recall=0.9310, Brier=0.2077",3 / 5
-Stage 2 — Regression,LightGBM,RMSLE (Stage 2) = 0.7440,"MdAE=7.760 MW, MAE=17.936 MW, Spearman=0.3002, R2(log1p)=0.1249",3 / 5
-End-to-End Two-Stage Pipeline,LightGBM -> LightGBM,RMSLE (E2E) = 1.8195,"MAE(E2E)=14.913 MW, MdAE(E2E)=11.351 MW, Routing: 0=4,937 (20.8%) | 1=18,835 (79.2%)",Combined Best
+Stage 1 — Classification,LightGBM,ROC-AUC = 0.7282,"F1=0.6881, F2=0.7198, Recall=0.7426, Brier=0.2077",3 / 5
+Stage 2 — Regression,LightGBM,RMSLE (Stage 2) = 0.7611,"MdAE=8.354 MW, MAE=19.217 MW, Spearman=0.3038, R2(log1p)=0.1235",3 / 5
+End-to-End Two-Stage Pipeline,LightGBM -> LightGBM,RMSLE (E2E) = 1.7673,"MAE(E2E)=13.922 MW, MdAE(E2E)=8.288 MW, Routing: 0=9,996 (42.0%) | 1=13,776 (58.0%)",Combined Best
