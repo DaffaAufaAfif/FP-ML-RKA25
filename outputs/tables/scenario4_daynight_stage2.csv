@@ -1,0 +1,7 @@
+Model,Waktu,N_Sampel,RMSLE,MdAE_MW,MAE_MW,Spearman_rho,R2_log1p
+Linear Regression (Ridge),Day (daynight_N=0),11342,0.7606,7.953,17.899,0.2241,0.0703
+Linear Regression (Ridge),Night (daynight_N=1),532,0.7805,7.128,17.072,0.2436,0.0604
+XGBoost,Day (daynight_N=0),11342,0.7409,7.649,17.579,0.2874,0.1178
+XGBoost,Night (daynight_N=1),532,0.7556,6.831,16.825,0.3209,0.1193
+LightGBM,Day (daynight_N=0),11342,0.7376,7.578,17.517,0.2995,0.1256
+LightGBM,Night (daynight_N=1),532,0.7441,6.677,16.533,0.3285,0.1459

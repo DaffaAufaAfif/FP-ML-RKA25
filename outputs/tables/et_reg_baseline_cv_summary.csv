@@ -1,0 +1,3 @@
+validation,RMSLE_mean,RMSLE_std
+Stratified 5-Fold,0.7391,0.0038
+Spatial GroupKFold 5-Fold,0.757,0.0047
