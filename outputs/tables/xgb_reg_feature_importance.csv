@@ -1,0 +1,16 @@
+Fitur,Gain_Importance,Mean_Abs_SHAP_S2,Mean_Abs_SHAP_S1,Rank_S2,Rank_S1
+lat,5.416,0.096,0.1779,1,2
+lon,4.9286,0.0865,0.1397,2,3
+pressure_mean,2.6303,0.0365,0.04,3,12
+daynight_N,12.9875,0.0281,0.3538,4,1
+wind_direction_mean,2.5842,0.0227,0.0344,5,14
+fire_weather_index,2.5987,0.0213,0.126,6,4
+humidity_min,2.8573,0.0177,0.0588,7,8
+dewpoint_mean,2.7071,0.0174,0.0735,8,5
+temp_range,2.3263,0.0172,0.0678,9,6
+solar_radiation_mean,2.5568,0.016,0.0568,10,9
+temp_mean,2.5574,0.0156,0.0446,11,11
+evapotranspiration_total,2.5112,0.0153,0.0478,12,10
+wind_speed_max,2.4248,0.0152,0.037,13,13
+cloud_cover_mean,2.4049,0.0144,0.0606,14,7
+wind_direction_std,2.377,0.0134,0.0317,15,15

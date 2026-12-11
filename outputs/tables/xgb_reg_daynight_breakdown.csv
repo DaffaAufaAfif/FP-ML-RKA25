@@ -1,0 +1,3 @@
+Regime,N_Sampel,Mean_Actual_MW,Median_Actual_MW,Mean_Pred_Med_MW,RMSLE,MdAE_MW,MAE_MW_med,Spearman_rho,R2_log1p
+Siang (daynight_N=0),11342,28.1069,15.39,19.2917,0.7349,7.5547,17.4581,0.3055,0.132
+Malam (daynight_N=1),532,26.1185,13.96,19.27,0.7367,6.9909,16.5983,0.3614,0.1628

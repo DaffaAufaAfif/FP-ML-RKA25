@@ -1,0 +1,3 @@
+Model,Features,Strat_5F_RMSLE,Spatial_5F_RMSLE,Spatial_5F_MdAE_MW,Spatial_5F_Spearman,Spatial_5F_R2_log1p,Holdout_RMSLE,Smearing_s_hat,MdAE_MW,MAE_MW_med,MAE_MW_smear,Spearman_rho,R2_log1p,RMSE_MW_diag,Fit_Time_s,Latency_ms_1k
+XGBoost Baseline (L2),FEATURES_BASE (15),0.7391 +/- 0.0040,0.7599 +/- 0.0044,7.793,0.2403,0.0753,0.7416,1.3949,7.6263,17.5451,20.0188,0.2908,0.1187,38.8942,,
+XGBoost Tuned (Squared Error (L2)),FEATURES_BASE (15),0.7343 +/- 0.0043,0.7536 +/- 0.0043,7.738,0.2576,0.0904,0.735,1.3901,7.5224,17.4196,19.8036,0.3093,0.1343,38.7089,2.75,1.95
