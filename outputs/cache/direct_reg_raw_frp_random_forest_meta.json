@@ -1,0 +1,28 @@
+{
+  "model_key": "random_forest",
+  "target_mode": "raw_frp",
+  "train_seconds": 36.21,
+  "oof_fold_rmsle": [
+    0.7998,
+    0.7951,
+    0.7995,
+    0.7967,
+    0.7983
+  ],
+  "oof_rmsle_mean": 0.7979,
+  "oof_rmsle_std": 0.0018,
+  "oof_reg_metrics": {
+    "RMSLE": 0.7979,
+    "MAE_MW": 12.4906,
+    "MdAE_MW": 5.0525,
+    "Spearman_rho": 0.5303,
+    "R2_log1p": 0.3459
+  },
+  "oof_roc_auc": 0.7117,
+  "oof_pr_auc": 0.6789,
+  "thresholds_mw": {
+    "tau_youden": 10.0014,
+    "tau_f1": 7.9302,
+    "tau_f2": 4.0282
+  }
+}

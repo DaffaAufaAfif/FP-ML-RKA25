@@ -1,0 +1,3 @@
+Subset,Count,Mean_FRP_MW,Median_FRP_MW,Q25_MW,Q75_MW,Zero_Pct
+occured == 0 (No Confirmed Fire),47524,9.22,4.92,2.63,8.95,0.01
+occured == 1 (Confirmed Fire),47562,28.134,15.44,10.11,27.087,0.08

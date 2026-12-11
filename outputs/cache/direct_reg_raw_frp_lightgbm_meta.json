@@ -1,0 +1,28 @@
+{
+  "model_key": "lightgbm",
+  "target_mode": "raw_frp",
+  "train_seconds": 12.04,
+  "oof_fold_rmsle": [
+    0.8016,
+    0.7983,
+    0.8037,
+    0.8015,
+    0.8032
+  ],
+  "oof_rmsle_mean": 0.8016,
+  "oof_rmsle_std": 0.0019,
+  "oof_reg_metrics": {
+    "RMSLE": 0.8017,
+    "MAE_MW": 12.5703,
+    "MdAE_MW": 5.1176,
+    "Spearman_rho": 0.5239,
+    "R2_log1p": 0.3397
+  },
+  "oof_roc_auc": 0.7087,
+  "oof_pr_auc": 0.6725,
+  "thresholds_mw": {
+    "tau_youden": 10.1002,
+    "tau_f1": 7.3817,
+    "tau_f2": 3.2589
+  }
+}

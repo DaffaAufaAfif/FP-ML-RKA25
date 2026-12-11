@@ -1,0 +1,28 @@
+{
+  "model_key": "lightgbm",
+  "target_mode": "zero_inflated_frp",
+  "train_seconds": 12.31,
+  "oof_fold_rmsle": [
+    1.4378,
+    1.4329,
+    1.4279,
+    1.4307,
+    1.4284
+  ],
+  "oof_rmsle_mean": 1.4315,
+  "oof_rmsle_std": 0.0036,
+  "oof_reg_metrics": {
+    "RMSLE": 1.4315,
+    "MAE_MW": 12.9631,
+    "MdAE_MW": 4.7445,
+    "Spearman_rho": 0.4153,
+    "R2_log1p": 0.1838
+  },
+  "oof_roc_auc": 0.7238,
+  "oof_pr_auc": 0.6937,
+  "thresholds_mw": {
+    "tau_youden": 2.9569,
+    "tau_f1": 1.6437,
+    "tau_f2": 0.6267
+  }
+}

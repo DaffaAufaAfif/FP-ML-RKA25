@@ -1,0 +1,28 @@
+{
+  "model_key": "ridge",
+  "target_mode": "raw_frp",
+  "train_seconds": 2.33,
+  "oof_fold_rmsle": [
+    0.834,
+    0.831,
+    0.8351,
+    0.8326,
+    0.8374
+  ],
+  "oof_rmsle_mean": 0.834,
+  "oof_rmsle_std": 0.0022,
+  "oof_reg_metrics": {
+    "RMSLE": 0.834,
+    "MAE_MW": 12.8704,
+    "MdAE_MW": 5.3505,
+    "Spearman_rho": 0.4689,
+    "R2_log1p": 0.2853
+  },
+  "oof_roc_auc": 0.6914,
+  "oof_pr_auc": 0.6556,
+  "thresholds_mw": {
+    "tau_youden": 10.0244,
+    "tau_f1": 8.0073,
+    "tau_f2": 3.3926
+  }
+}

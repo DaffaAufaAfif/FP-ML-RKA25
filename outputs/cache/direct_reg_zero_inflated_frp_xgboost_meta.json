@@ -1,0 +1,28 @@
+{
+  "model_key": "xgboost",
+  "target_mode": "zero_inflated_frp",
+  "train_seconds": 8.65,
+  "oof_fold_rmsle": [
+    1.4405,
+    1.4371,
+    1.4328,
+    1.4369,
+    1.4357
+  ],
+  "oof_rmsle_mean": 1.4366,
+  "oof_rmsle_std": 0.0025,
+  "oof_reg_metrics": {
+    "RMSLE": 1.4364,
+    "MAE_MW": 13.0089,
+    "MdAE_MW": 4.7334,
+    "Spearman_rho": 0.4076,
+    "R2_log1p": 0.1782
+  },
+  "oof_roc_auc": 0.719,
+  "oof_pr_auc": 0.6895,
+  "thresholds_mw": {
+    "tau_youden": 3.1466,
+    "tau_f1": 1.7414,
+    "tau_f2": 0.6389
+  }
+}

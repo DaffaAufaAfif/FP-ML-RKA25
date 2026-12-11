@@ -1,0 +1,4 @@
+Approach,Best_Model,Cls_ROC_AUC,Cls_PR_AUC,Cls_Accuracy,Cls_F1_Balanced,Cls_Night_PR_AUC,Reg_RMSLE_FireOnly,Reg_MdAE_FireOnly_MW,E2E_RMSLE_Direct,E2E_RMSLE_Gated,E2E_MdAE_MW,E2E_Spearman
+Two-Stage Hurdle (Baseline Main),Extra Trees -> Extra Trees,0.7359,0.7088,0.6672,0.6888,0.4783,0.7507,8.113,1.759,1.759,7.921,0.3659
+Direct Regression (zero_inflated_frp),Random Forest,0.7303,0.7003,0.6642,0.6852,0.4838,1.4613,10.583,1.4253,1.5599,4.579,0.4226
+"Direct Regression (raw_frp, no occured label)",Random Forest,0.714,0.677,0.6522,0.6868,0.483,0.8233,6.151,1.7202,1.6755,8.73,0.4133
