@@ -1,0 +1,3 @@
+occured,total_rows,frp_zero_count,frp_pos_count,min_MW,Q25_MW,median_MW,mean_MW,Q75_MW,Q95_MW,max_MW
+0,59406,8,59398,0.0,2.63,4.92,9.205,8.95,29.788,839.94
+1,59452,53,59399,0.0,10.1,15.41,28.103,27.09,98.752,1056.15
