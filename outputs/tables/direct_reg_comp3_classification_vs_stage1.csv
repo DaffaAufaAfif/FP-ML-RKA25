@@ -8,7 +8,7 @@ Random Forest,random_forest,Direct FRP (raw_frp),10.00 MW,0.714,0.677,0.6522,0.6
 Extra Trees,extra_trees,Stage 1 Classification (p >= 0.50),p = 0.50,0.7359,0.7088,0.6672,0.6888,0.7166,0.647,0.7364,0.4783
 Extra Trees,extra_trees,Direct FRP (zero_inflated_frp),3.29 MW,0.7285,0.697,0.6632,0.6827,0.7071,0.6456,0.7244,0.4817
 Extra Trees,extra_trees,Direct FRP (raw_frp),10.24 MW,0.7119,0.6746,0.6506,0.6845,0.7267,0.6241,0.7578,0.472
-XGBoost,xgboost,Stage 1 Classification (p >= 0.50),p = 0.50,0.7202,0.6899,0.6569,0.6853,0.7209,0.6332,0.7468,0.4389
+XGBoost,xgboost,Stage 1 Classification (p >= 0.50),p = 0.50,0.7274,0.6972,0.6635,0.6907,0.7257,0.6393,0.7511,0.4624
 XGBoost,xgboost,Direct FRP (zero_inflated_frp),3.15 MW,0.7202,0.6867,0.6591,0.6861,0.7202,0.6359,0.7449,0.4369
 XGBoost,xgboost,Direct FRP (raw_frp),9.91 MW,0.7066,0.6663,0.6454,0.6857,0.7358,0.6159,0.7734,0.4399
 LightGBM,lightgbm,Stage 1 Classification (p >= 0.50),p = 0.50,0.7282,0.6983,0.6632,0.6881,0.7198,0.641,0.7426,0.4467

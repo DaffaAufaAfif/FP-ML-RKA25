@@ -14,7 +14,7 @@ Extra Trees,extra_trees,Direct (zero_inflated_frp) - Direct,1.4291,12.932,4.558,
 Extra Trees,extra_trees,Direct (zero_inflated_frp) - Gated,1.5675,12.784,4.729,0.3808
 Extra Trees,extra_trees,Direct (raw_frp) - Direct,1.7234,13.713,8.994,0.4073
 Extra Trees,extra_trees,Direct (raw_frp) - Gated,1.6781,12.942,7.551,0.3766
-XGBoost,xgboost,Two-Stage (Cls -> Reg),1.7818,14.079,8.591,0.3528
+XGBoost,xgboost,Two-Stage (Cls -> Reg),1.7617,13.893,8.315,0.3661
 XGBoost,xgboost,Direct (zero_inflated_frp) - Direct,1.4358,12.962,4.711,0.4066
 XGBoost,xgboost,Direct (zero_inflated_frp) - Gated,1.56,12.835,4.88,0.3741
 XGBoost,xgboost,Direct (raw_frp) - Direct,1.7229,13.802,8.741,0.397
