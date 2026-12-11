@@ -1,2 +1,2 @@
 variabel,count,zero_count,pos_count,mean_MW,std_MW,skew,min_MW,Q25_MW,median_MW,Q75_MW,Q90_MW,Q95_MW,Q99_MW,max_MW
-"frp (raw, all rows)",118858,61,118797,18.658,32.614,6.183,0.0,4.77,9.67,18.48,38.51,66.961,167.874,1056.15
+frp (all rows),118858,61,118797,18.658,32.614,6.183,0.0,4.77,9.67,18.48,38.51,66.961,167.874,1056.15
