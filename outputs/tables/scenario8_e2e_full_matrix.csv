@@ -1,26 +1,26 @@
 Stage1_Model,Stage2_Model,Pipeline,Threshold,Routed_Fire (%),RMSLE_E2E,MAE_E2E_MW,MdAE_E2E_MW,Spearman_E2E
 Random Forest,Extra Trees,Random Forest -> Extra Trees,0.5,57.37,1.7588,13.771,7.963,0.3659
+Random Forest,XGBoost,Random Forest -> XGBoost,0.5,57.37,1.7589,13.806,8.08,0.3646
 Extra Trees,Extra Trees,Extra Trees -> Extra Trees,0.5,56.93,1.759,13.763,7.921,0.3659
+Extra Trees,XGBoost,Extra Trees -> XGBoost,0.5,56.93,1.7591,13.796,8.01,0.3646
 Extra Trees,Random Forest,Extra Trees -> Random Forest,0.5,56.93,1.7591,13.788,7.977,0.3674
 Random Forest,Random Forest,Random Forest -> Random Forest,0.5,57.37,1.7592,13.803,8.02,0.3673
 Random Forest,LightGBM,Random Forest -> LightGBM,0.5,57.37,1.7596,13.837,8.08,0.3632
 Extra Trees,LightGBM,Extra Trees -> LightGBM,0.5,56.93,1.7597,13.826,8.01,0.3632
-Random Forest,XGBoost,Random Forest -> XGBoost,0.5,57.37,1.7611,13.873,8.116,0.3617
-Extra Trees,XGBoost,Extra Trees -> XGBoost,0.5,56.93,1.7616,13.868,8.071,0.3607
+XGBoost,XGBoost,XGBoost -> XGBoost,0.5,58.76,1.7617,13.893,8.315,0.3661
+XGBoost,Extra Trees,XGBoost -> Extra Trees,0.5,58.76,1.762,13.864,8.239,0.3666
+XGBoost,Random Forest,XGBoost -> Random Forest,0.5,58.76,1.7621,13.891,8.241,0.3687
+XGBoost,LightGBM,XGBoost -> LightGBM,0.5,58.76,1.7624,13.92,8.34,0.3652
 Random Forest,Linear Regression (Ridge),Random Forest -> Linear Regression (Ridge),0.5,57.37,1.7645,13.953,8.35,0.3499
 Extra Trees,Linear Regression (Ridge),Extra Trees -> Linear Regression (Ridge),0.5,56.93,1.7652,13.942,8.3,0.3497
+LightGBM,XGBoost,LightGBM -> XGBoost,0.5,57.95,1.7666,13.891,8.27,0.3621
 LightGBM,Extra Trees,LightGBM -> Extra Trees,0.5,57.95,1.7667,13.861,8.177,0.3631
 LightGBM,Random Forest,LightGBM -> Random Forest,0.5,57.95,1.7671,13.892,8.175,0.3646
 LightGBM,LightGBM,LightGBM -> LightGBM,0.5,57.95,1.7673,13.922,8.288,0.361
-LightGBM,XGBoost,LightGBM -> XGBoost,0.5,57.95,1.7688,13.961,8.331,0.3593
+XGBoost,Linear Regression (Ridge),XGBoost -> Linear Regression (Ridge),0.5,58.76,1.7676,14.033,8.579,0.3514
 LightGBM,Linear Regression (Ridge),LightGBM -> Linear Regression (Ridge),0.5,57.95,1.7718,14.026,8.534,0.3483
-XGBoost,Extra Trees,XGBoost -> Extra Trees,0.5,58.99,1.7796,13.979,8.442,0.3565
-XGBoost,Random Forest,XGBoost -> Random Forest,0.5,58.99,1.7799,14.008,8.451,0.3581
-XGBoost,LightGBM,XGBoost -> LightGBM,0.5,58.99,1.7803,14.039,8.542,0.3543
-XGBoost,XGBoost,XGBoost -> XGBoost,0.5,58.99,1.7818,14.079,8.591,0.3528
-XGBoost,Linear Regression (Ridge),XGBoost -> Linear Regression (Ridge),0.5,58.99,1.7853,14.153,8.778,0.3404
 Logistic Regression,Random Forest,Logistic Regression -> Random Forest,0.5,59.27,1.8277,14.263,8.9,0.3238
+Logistic Regression,XGBoost,Logistic Regression -> XGBoost,0.5,59.27,1.8278,14.27,8.982,0.3216
 Logistic Regression,LightGBM,Logistic Regression -> LightGBM,0.5,59.27,1.8284,14.299,9.03,0.3212
 Logistic Regression,Extra Trees,Logistic Regression -> Extra Trees,0.5,59.27,1.8285,14.251,8.899,0.3214
-Logistic Regression,XGBoost,Logistic Regression -> XGBoost,0.5,59.27,1.8305,14.348,9.103,0.319
 Logistic Regression,Linear Regression (Ridge),Logistic Regression -> Linear Regression (Ridge),0.5,59.27,1.84,14.506,9.289,0.3063
