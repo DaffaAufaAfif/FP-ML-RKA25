@@ -1,0 +1,7 @@
+Stage,Model,Metric,N_Geo_Cells,Mean,Std,Median
+Stage 1 (Cls),Logistic Regression,ROC-AUC per geo_group,168,0.6691,0.0944,0.6821
+Stage 1 (Cls),XGBoost,ROC-AUC per geo_group,168,0.6936,0.0926,0.7013
+Stage 1 (Cls),LightGBM,ROC-AUC per geo_group,168,0.6986,0.0899,0.7031
+Stage 2 (Reg),Linear Regression (Ridge),RMSLE per geo_group,103,0.7427,0.1391,0.7168
+Stage 2 (Reg),XGBoost,RMSLE per geo_group,103,0.7264,0.1326,0.7078
+Stage 2 (Reg),LightGBM,RMSLE per geo_group,103,0.7237,0.1318,0.7075

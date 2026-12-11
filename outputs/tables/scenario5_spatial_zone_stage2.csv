@@ -1,0 +1,10 @@
+Model,Zona_Lintang,N_Sampel,RMSLE,MdAE_MW,MAE_MW,Spearman_rho
+Linear Regression (Ridge),Tropis (|lat|<=23.5),9270,0.73,7.306,15.286,0.1719
+Linear Regression (Ridge),Subtropis/Temp (23.5-50),1305,0.8094,9.055,21.027,0.2344
+Linear Regression (Ridge),Boreal (|lat|>50),1299,0.9163,14.845,33.064,0.2866
+XGBoost,Tropis (|lat|<=23.5),9270,0.7145,7.042,15.095,0.2373
+XGBoost,Subtropis/Temp (23.5-50),1305,0.7838,8.777,20.464,0.3069
+XGBoost,Boreal (|lat|>50),1299,0.8754,13.826,32.095,0.3974
+LightGBM,Tropis (|lat|<=23.5),9270,0.7102,6.993,15.012,0.2514
+LightGBM,Subtropis/Temp (23.5-50),1305,0.7772,8.747,20.306,0.3245
+LightGBM,Boreal (|lat|>50),1299,0.8781,13.567,32.186,0.3929

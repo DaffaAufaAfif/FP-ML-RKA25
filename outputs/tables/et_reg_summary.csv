@@ -1,0 +1,2 @@
+Model,Features,Strat_5F_RMSLE,Spatial_5F_RMSLE,Holdout_RMSLE,Smearing_s_hat,MdAE_MW,MAE_MW_med,MAE_MW_smear,Spearman_rho,R2_log1p,RMSE_MW_diag,Fit_Time_s,Latency_ms_1k
+Extra Trees,FEATURES_BASE (15),0.7303 +/- 0.0043,0.7519 +/- 0.0035,0.7294,1.3829,7.45,17.3,19.63,0.3303,0.1474,38.53,8.92,26.1

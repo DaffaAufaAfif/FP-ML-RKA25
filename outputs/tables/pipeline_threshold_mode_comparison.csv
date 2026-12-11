@@ -1,0 +1,10 @@
+Model,Threshold_Mode,Threshold,Threshold_Source,Pred_0 (Skip S2),Pred_1 (Masuk S2),Pred_1 (%),Accuracy,Precision,Recall,F1,F2,RMSLE_E2E (+LightGBM)
+Logistic Regression,default_0.5,0.5,default (0.50),9683,14089,59.27,0.6373,0.616,0.7299,0.6682,0.7039,1.8284
+Logistic Regression,tau_f1,0.35,tau_f1 (logreg_cls_meta.json),4272,19500,82.03,0.6174,0.5716,0.9375,0.7102,0.8311,1.8655
+Logistic Regression,tau_f2,0.175,tau_f2 (logreg_cls_meta.json),2496,21276,89.5,0.5843,0.5472,0.9791,0.702,0.8456,1.9336
+XGBoost,default_0.5,0.5,default (0.50),9749,14023,58.99,0.6569,0.6332,0.7468,0.6853,0.7209,1.7803
+XGBoost,tau_f1,0.5,fallback 0.50 (tanpa tau_f1),9749,14023,58.99,0.6569,0.6332,0.7468,0.6853,0.7209,1.7803
+XGBoost,tau_f2,0.5,fallback 0.50 (tanpa tau_f2),9749,14023,58.99,0.6569,0.6332,0.7468,0.6853,0.7209,1.7803
+LightGBM,default_0.5,0.5,default (0.50),9996,13776,57.95,0.6632,0.641,0.7426,0.6881,0.7198,1.7673
+LightGBM,tau_f1,0.35,tau_f1 (lgbm_cls_meta.json),4937,18835,79.23,0.6389,0.5877,0.931,0.7206,0.8336,1.8195
+LightGBM,tau_f2,0.175,tau_f2 (lgbm_cls_meta.json),2679,21093,88.73,0.5949,0.5536,0.9821,0.7081,0.8504,1.9115
