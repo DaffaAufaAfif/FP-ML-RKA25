@@ -2,6 +2,12 @@ Model,Tier_Intensitas,N_Sampel,Mean_Actual_MW,Mean_Pred_MW,RMSLE,MdAE_MW,MAE_MW
 Linear Regression (Ridge),< 10 MW (Low),2899,7.56,17.68,0.827,9.445,10.119
 Linear Regression (Ridge),10-50 MW (Moderate),7551,20.35,18.73,0.4294,5.356,7.547
 Linear Regression (Ridge),> 50 MW (High),1424,110.33,22.01,1.5702,66.498,88.323
+Random Forest,< 10 MW (Low),2899,7.56,17.06,0.7959,8.459,9.5
+Random Forest,10-50 MW (Moderate),7551,20.35,19.1,0.4371,5.252,7.679
+Random Forest,> 50 MW (High),1424,110.33,25.49,1.47,64.184,84.931
+Extra Trees,< 10 MW (Low),2899,7.56,16.97,0.7906,8.519,9.406
+Extra Trees,10-50 MW (Moderate),7551,20.35,19.03,0.4357,5.193,7.66
+Extra Trees,> 50 MW (High),1424,110.33,26.11,1.4688,63.733,84.463
 XGBoost,< 10 MW (Low),2899,7.56,17.21,0.8041,8.734,9.651
 XGBoost,10-50 MW (Moderate),7551,20.35,19.0,0.4449,5.25,7.799
 XGBoost,> 50 MW (High),1424,110.33,25.16,1.4899,64.454,85.294

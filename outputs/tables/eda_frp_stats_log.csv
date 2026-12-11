@@ -3,7 +3,7 @@ n,59399.0
 mean,28.128
 std,39.904
 median,15.43
-skew_raw,4.983
+skew_frp,4.983
 skew_log1p,1.044
 min,0.2
 max,1056.15

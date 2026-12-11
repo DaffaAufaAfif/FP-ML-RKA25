@@ -2,6 +2,12 @@ Model,Zona_Lintang,N_Sampel,ROC_AUC,PR_AUC,F1,Recall
 Logistic Regression,Tropis (|lat|<=23.5),18473,0.673,0.6477,0.6536,0.7129
 Logistic Regression,Subtropis/Temp (23.5-50),2630,0.7485,0.7201,0.7096,0.7735
 Logistic Regression,Boreal (|lat|>50),2669,0.747,0.6694,0.7294,0.807
+Random Forest,Tropis (|lat|<=23.5),18473,0.7195,0.6952,0.6815,0.7345
+Random Forest,Subtropis/Temp (23.5-50),2630,0.7792,0.7611,0.7171,0.7551
+Random Forest,Boreal (|lat|>50),2669,0.7785,0.7255,0.724,0.7703
+Extra Trees,Tropis (|lat|<=23.5),18473,0.7208,0.6976,0.6789,0.7272
+Extra Trees,Subtropis/Temp (23.5-50),2630,0.7831,0.7654,0.7212,0.7635
+Extra Trees,Boreal (|lat|>50),2669,0.7793,0.7205,0.7275,0.7749
 XGBoost,Tropis (|lat|<=23.5),18473,0.6999,0.6727,0.6724,0.7343
 XGBoost,Subtropis/Temp (23.5-50),2630,0.7764,0.7505,0.722,0.7666
 XGBoost,Boreal (|lat|>50),2669,0.7766,0.7172,0.7406,0.8155

@@ -1,11 +1,11 @@
 Stage,Model,Status,Estimator,Pipeline_Steps,Key_Hyperparams
 Stage 1 (Cls),Logistic Regression,LOADED,LogisticRegression,prep -> scaler_in -> expand -> scaler_out -> model,C=7.2867
-Stage 1 (Cls),Random Forest,SKIPPED,-,-,-
-Stage 1 (Cls),Extra Trees,SKIPPED,-,-,-
+Stage 1 (Cls),Random Forest,LOADED,RandomForestClassifier,prep -> model,"max_depth=23, n_estimators=250"
+Stage 1 (Cls),Extra Trees,LOADED,ExtraTreesClassifier,prep -> model,"max_depth=37, n_estimators=200"
 Stage 1 (Cls),XGBoost,LOADED,XGBClassifier,model,"objective=binary:logistic, colsample_bytree=0.8, learning_rate=0.05, max_depth=6, n_estimators=500, subsample=0.8"
 Stage 1 (Cls),LightGBM,LOADED,LGBMClassifier,prep -> model,"colsample_bytree=0.9194, learning_rate=0.0219, max_depth=-1, min_child_samples=41, n_estimators=737, num_leaves=119, objective=binary, reg_alpha=5.907, reg_lambda=0.4585, subsample=0.9572"
 Stage 2 (Reg),Linear Regression (Ridge),LOADED,Ridge,prep -> scaler_in -> expand -> scaler_out -> model,alpha=15.2899
-Stage 2 (Reg),Random Forest,SKIPPED,-,-,-
-Stage 2 (Reg),Extra Trees,SKIPPED,-,-,-
+Stage 2 (Reg),Random Forest,LOADED,RandomForestRegressor,imputer -> model,"max_depth=25, n_estimators=250"
+Stage 2 (Reg),Extra Trees,LOADED,ExtraTreesRegressor,prep -> model,"max_depth=38, n_estimators=400"
 Stage 2 (Reg),XGBoost,LOADED,XGBRegressor,model,"objective=reg:squarederror, colsample_bytree=0.8, learning_rate=0.05, max_depth=6, n_estimators=500, subsample=0.8"
 Stage 2 (Reg),LightGBM,LOADED,LGBMRegressor,prep -> model,"colsample_bytree=0.7534, learning_rate=0.036, max_depth=-1, min_child_samples=102, n_estimators=258, num_leaves=107, objective=huber, reg_alpha=5.5082, reg_lambda=0.5001, subsample=0.9408, alpha=1.88"
