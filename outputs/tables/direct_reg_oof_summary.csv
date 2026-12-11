@@ -1,11 +1,11 @@
-Target_Mode,Model,Model_Key,OOF_RMSLE_Mean,OOF_RMSLE_Std,OOF_MAE_MW,OOF_MdAE_MW,OOF_Spearman,OOF_ROC_AUC,OOF_PR_AUC,Tau_Youden_MW,Tau_F1_MW,Tau_F2_MW,Train_Sec
-zero_inflated_frp,Random Forest,random_forest,1.4276,0.0031,12.9155,4.6416,0.4208,0.7282,0.7008,3.1756,1.8743,0.8075,36.47
-zero_inflated_frp,Extra Trees,extra_trees,1.4309,0.003,13.0032,4.581,0.417,0.7266,0.6991,3.287,2.0602,0.6583,11.52
-zero_inflated_frp,LightGBM,lightgbm,1.4315,0.0036,12.9631,4.7445,0.4153,0.7238,0.6937,2.9569,1.6437,0.6267,12.31
-zero_inflated_frp,XGBoost,xgboost,1.4366,0.0025,13.0089,4.7334,0.4076,0.719,0.6895,3.1466,1.7414,0.6389,8.65
-zero_inflated_frp,Linear Regression (Ridge),ridge,1.4643,0.0022,13.2172,4.6789,0.3642,0.6998,0.6704,3.1113,1.8179,0.6675,3.09
-raw_frp,Random Forest,random_forest,0.7979,0.0018,12.4906,5.0525,0.5303,0.7117,0.6789,10.0014,7.9302,4.0282,36.21
-raw_frp,Extra Trees,extra_trees,0.8031,0.0018,12.5351,5.136,0.5222,0.7104,0.6783,10.245,8.2593,3.3916,11.74
-raw_frp,LightGBM,lightgbm,0.8016,0.0019,12.5703,5.1176,0.5239,0.7087,0.6725,10.1002,7.3817,3.2589,12.04
-raw_frp,XGBoost,xgboost,0.8052,0.002,12.6102,5.1367,0.5171,0.7059,0.6711,9.9078,7.5278,3.6788,9.6
-raw_frp,Linear Regression (Ridge),ridge,0.834,0.0022,12.8704,5.3505,0.4689,0.6914,0.6556,10.0244,8.0073,3.3926,2.33
+Target_Mode,Model,Model_Key,OOF_RMSLE_Mean,OOF_RMSLE_Std,OOF_ROC_AUC,OOF_PR_AUC,Tau_Youden_MW,Tau_F1_MW,Tau_F2_MW
+zero_inflated_frp,Random Forest,random_forest,1.4276,0.0031,0.7282,0.7008,3.1756,1.8743,0.8075
+zero_inflated_frp,Extra Trees,extra_trees,1.4309,0.003,0.7266,0.6991,3.287,2.0602,0.6583
+zero_inflated_frp,LightGBM,lightgbm,1.4315,0.0036,0.7238,0.6937,2.9569,1.6437,0.6267
+zero_inflated_frp,XGBoost,xgboost,1.4366,0.0025,0.719,0.6895,3.1466,1.7414,0.6389
+zero_inflated_frp,Linear Regression (Ridge),ridge,1.4643,0.0022,0.6998,0.6704,3.1113,1.8179,0.6675
+raw_frp,Random Forest,random_forest,0.7979,0.0018,0.7117,0.6789,10.0014,7.9302,4.0282
+raw_frp,Extra Trees,extra_trees,0.8031,0.0018,0.7104,0.6783,10.245,8.2593,3.3916
+raw_frp,LightGBM,lightgbm,0.8016,0.0019,0.7087,0.6725,10.1002,7.3817,3.2589
+raw_frp,XGBoost,xgboost,0.8052,0.002,0.7059,0.6711,9.9078,7.5278,3.6788
+raw_frp,Linear Regression (Ridge),ridge,0.834,0.0022,0.6914,0.6556,10.0244,8.0073,3.3926

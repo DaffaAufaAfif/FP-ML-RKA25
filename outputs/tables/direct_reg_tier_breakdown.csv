@@ -1,7 +1,10 @@
-Target_Mode,Best_Model,FRP_Tier,N_Samples,RMSLE,MAE_MW,MdAE_MW
-zero_inflated_frp,Random Forest,<10 MW (Low),2899,0.7396,3.889,3.77
-zero_inflated_frp,Random Forest,10-50 MW (Medium),7551,1.3726,14.824,12.296
-zero_inflated_frp,Random Forest,>50 MW (High),1424,2.5887,100.688,79.325
-raw_frp,Random Forest,<10 MW (Low),2899,0.5344,4.706,3.863
-raw_frp,Random Forest,10-50 MW (Medium),7551,0.6074,8.981,6.194
-raw_frp,Random Forest,>50 MW (High),1424,1.7649,90.376,69.901
+Approach,Best_Model,FRP_Tier,N_Samples,RMSLE,MAE_MW,MdAE_MW
+Two-Stage Reg Only,Extra Trees,<10 MW (Low),2899,0.7906,9.406,8.519
+Two-Stage Reg Only,Extra Trees,10-50 MW (Medium),7551,0.4357,7.66,5.193
+Two-Stage Reg Only,Extra Trees,>50 MW (High),1424,1.4688,84.463,63.733
+Direct (raw_frp),Random Forest,<10 MW (Low),2899,0.5344,4.706,3.863
+Direct (raw_frp),Random Forest,10-50 MW (Medium),7551,0.6074,8.981,6.194
+Direct (raw_frp),Random Forest,>50 MW (High),1424,1.7649,90.376,69.901
+Direct (zero_inflated_frp),Random Forest,<10 MW (Low),2899,0.7396,3.889,3.77
+Direct (zero_inflated_frp),Random Forest,10-50 MW (Medium),7551,1.3726,14.824,12.296
+Direct (zero_inflated_frp),Random Forest,>50 MW (High),1424,2.5887,100.688,79.325

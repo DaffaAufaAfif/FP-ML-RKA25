@@ -2,30 +2,30 @@ Target_Mode,Model,Model_Key,Threshold_Mode,Tau_FRP_MW,ROC_AUC,PR_AUC,Accuracy,F1
 zero_inflated_frp,Linear Regression (Ridge),ridge,tau_youden,3.111,0.6938,0.6608,0.6373,0.6764,0.7231,0.6107,0.758,62.09,0.3152,0.0075
 zero_inflated_frp,Linear Regression (Ridge),ridge,tau_f1,1.818,0.6938,0.6608,0.6185,0.711,0.832,0.5723,0.9385,82.02,0.3152,0.1907
 zero_inflated_frp,Linear Regression (Ridge),ridge,tau_f2,0.667,0.6938,0.6608,0.5764,0.6988,0.8453,0.5423,0.9826,90.63,0.3152,0.6224
-zero_inflated_frp,Random Forest,random_forest,tau_youden,3.176,0.7303,0.7003,0.6642,0.6852,0.7116,0.6451,0.7304,56.63,0.4838,0.2766
-zero_inflated_frp,Random Forest,random_forest,tau_f1,1.874,0.7303,0.7003,0.6405,0.7192,0.8279,0.5901,0.9207,78.04,0.4838,0.3981
-zero_inflated_frp,Random Forest,random_forest,tau_f2,0.807,0.7303,0.7003,0.5989,0.7094,0.8499,0.5563,0.9791,88.03,0.4838,0.5888
-zero_inflated_frp,Extra Trees,extra_trees,tau_youden,3.287,0.7285,0.697,0.6632,0.6827,0.7071,0.6456,0.7244,56.12,0.4817,0.2243
-zero_inflated_frp,Extra Trees,extra_trees,tau_f1,2.06,0.7285,0.697,0.6395,0.7196,0.8301,0.5889,0.9248,78.55,0.4817,0.3402
-zero_inflated_frp,Extra Trees,extra_trees,tau_f2,0.658,0.7285,0.697,0.5933,0.7073,0.8503,0.5525,0.9827,88.95,0.4817,0.615
-zero_inflated_frp,XGBoost,xgboost,tau_youden,3.147,0.7202,0.6867,0.6591,0.6861,0.7202,0.6359,0.7449,58.59,0.4369,0.215
-zero_inflated_frp,XGBoost,xgboost,tau_f1,1.741,0.7202,0.6867,0.634,0.7181,0.8327,0.5841,0.9318,79.79,0.4369,0.3533
-zero_inflated_frp,XGBoost,xgboost,tau_f2,0.639,0.7202,0.6867,0.5907,0.7059,0.8491,0.5509,0.982,89.15,0.4369,0.643
-zero_inflated_frp,LightGBM,lightgbm,tau_youden,2.957,0.7261,0.6921,0.6629,0.6959,0.7393,0.634,0.7713,60.85,0.4366,0.2075
-zero_inflated_frp,LightGBM,lightgbm,tau_f1,1.644,0.7261,0.6921,0.6347,0.7192,0.835,0.5842,0.9354,80.09,0.4366,0.3364
-zero_inflated_frp,LightGBM,lightgbm,tau_f2,0.627,0.7261,0.6921,0.591,0.7058,0.8485,0.5512,0.9807,88.99,0.4366,0.6206
 raw_frp,Linear Regression (Ridge),ridge,tau_youden,10.024,0.6857,0.6481,0.631,0.679,0.7364,0.601,0.7803,64.94,0.3111,0.0019
 raw_frp,Linear Regression (Ridge),ridge,tau_f1,8.007,0.6857,0.6481,0.6123,0.7073,0.8291,0.5682,0.9367,82.45,0.3111,0.0093
 raw_frp,Linear Regression (Ridge),ridge,tau_f2,3.393,0.6857,0.6481,0.5811,0.7012,0.8466,0.5451,0.9825,90.15,0.3111,0.6112
+zero_inflated_frp,Random Forest,random_forest,tau_youden,3.176,0.7303,0.7003,0.6642,0.6852,0.7116,0.6451,0.7304,56.63,0.4838,0.2766
+zero_inflated_frp,Random Forest,random_forest,tau_f1,1.874,0.7303,0.7003,0.6405,0.7192,0.8279,0.5901,0.9207,78.04,0.4838,0.3981
+zero_inflated_frp,Random Forest,random_forest,tau_f2,0.807,0.7303,0.7003,0.5989,0.7094,0.8499,0.5563,0.9791,88.03,0.4838,0.5888
 raw_frp,Random Forest,random_forest,tau_youden,10.001,0.714,0.677,0.6522,0.6868,0.7303,0.6249,0.7625,61.03,0.483,0.2617
 raw_frp,Random Forest,random_forest,tau_f1,7.93,0.714,0.677,0.6304,0.7177,0.8362,0.5806,0.9396,80.94,0.483,0.314
 raw_frp,Random Forest,random_forest,tau_f2,4.028,0.714,0.677,0.5954,0.708,0.8497,0.554,0.9805,88.52,0.483,0.5682
+zero_inflated_frp,Extra Trees,extra_trees,tau_youden,3.287,0.7285,0.697,0.6632,0.6827,0.7071,0.6456,0.7244,56.12,0.4817,0.2243
+zero_inflated_frp,Extra Trees,extra_trees,tau_f1,2.06,0.7285,0.697,0.6395,0.7196,0.8301,0.5889,0.9248,78.55,0.4817,0.3402
+zero_inflated_frp,Extra Trees,extra_trees,tau_f2,0.658,0.7285,0.697,0.5933,0.7073,0.8503,0.5525,0.9827,88.95,0.4817,0.615
 raw_frp,Extra Trees,extra_trees,tau_youden,10.245,0.7119,0.6746,0.6506,0.6845,0.7267,0.6241,0.7578,60.73,0.472,0.2
 raw_frp,Extra Trees,extra_trees,tau_f1,8.259,0.7119,0.6746,0.6257,0.7158,0.8365,0.577,0.9425,81.7,0.472,0.2729
 raw_frp,Extra Trees,extra_trees,tau_f2,3.392,0.7119,0.6746,0.5912,0.7063,0.8498,0.5513,0.9828,89.18,0.472,0.6187
+zero_inflated_frp,XGBoost,xgboost,tau_youden,3.147,0.7202,0.6867,0.6591,0.6861,0.7202,0.6359,0.7449,58.59,0.4369,0.215
+zero_inflated_frp,XGBoost,xgboost,tau_f1,1.741,0.7202,0.6867,0.634,0.7181,0.8327,0.5841,0.9318,79.79,0.4369,0.3533
+zero_inflated_frp,XGBoost,xgboost,tau_f2,0.639,0.7202,0.6867,0.5907,0.7059,0.8491,0.5509,0.982,89.15,0.4369,0.643
 raw_frp,XGBoost,xgboost,tau_youden,9.908,0.7066,0.6663,0.6454,0.6857,0.7358,0.6159,0.7734,62.81,0.4399,0.2093
 raw_frp,XGBoost,xgboost,tau_f1,7.528,0.7066,0.6663,0.6257,0.7161,0.8373,0.5769,0.9438,81.83,0.4399,0.286
 raw_frp,XGBoost,xgboost,tau_f2,3.679,0.7066,0.6663,0.5927,0.7068,0.8495,0.5522,0.9816,88.9,0.4399,0.5907
+zero_inflated_frp,LightGBM,lightgbm,tau_youden,2.957,0.7261,0.6921,0.6629,0.6959,0.7393,0.634,0.7713,60.85,0.4366,0.2075
+zero_inflated_frp,LightGBM,lightgbm,tau_f1,1.644,0.7261,0.6921,0.6347,0.7192,0.835,0.5842,0.9354,80.09,0.4366,0.3364
+zero_inflated_frp,LightGBM,lightgbm,tau_f2,0.627,0.7261,0.6921,0.591,0.7058,0.8485,0.5512,0.9807,88.99,0.4366,0.6206
 raw_frp,LightGBM,lightgbm,tau_youden,10.1,0.7109,0.6706,0.6496,0.6809,0.7194,0.6252,0.7475,59.8,0.4486,0.2112
 raw_frp,LightGBM,lightgbm,tau_f1,7.382,0.7109,0.6706,0.6263,0.7174,0.8402,0.5769,0.9484,82.22,0.4486,0.3028
 raw_frp,LightGBM,lightgbm,tau_f2,3.259,0.7109,0.6706,0.5883,0.7052,0.8498,0.5493,0.9844,89.63,0.4486,0.6542

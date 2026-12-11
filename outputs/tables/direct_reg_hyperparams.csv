@@ -1,0 +1,6 @@
+Model,Estimator,Pipeline_Steps,Hyperparameters
+Linear Regression (Ridge),Ridge,prep -> poly -> scaler_out -> model,alpha=15.0
+Random Forest,RandomForestRegressor,prep -> model,"n_estimators=150, max_depth=22, max_features=sqrt, min_samples_leaf=3"
+Extra Trees,ExtraTreesRegressor,prep -> model,"n_estimators=150, max_depth=28, max_features=sqrt, min_samples_leaf=3"
+XGBoost,XGBRegressor,prep -> model,"n_estimators=500, max_depth=6, learning_rate=0.05, subsample=0.8, colsample_bytree=0.8, reg_alpha=1.0, reg_lambda=1.0, objective=reg:squarederror"
+LightGBM,LGBMRegressor,prep -> model,"n_estimators=500, max_depth=-1, learning_rate=0.035, num_leaves=95, min_child_samples=60, subsample=0.9, colsample_bytree=0.8, reg_alpha=3.0, reg_lambda=0.5, objective=regression"

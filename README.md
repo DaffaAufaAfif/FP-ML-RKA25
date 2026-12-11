@@ -48,17 +48,18 @@ Branch ini menguji hipotesis **langsung skip ke regresi**: alih-alih memisahkan 
   1. `zero_inflated_frp`: target `frp` untuk `occured == 1` dan `0.0 MW` untuk `occured == 0` (mengoptimalkan target E2E yang persis sama dengan Two-Stage Pipeline dalam 1 tahap).
   2. `raw_frp`: target `frp` mentah untuk seluruh baris tanpa menggunakan label `occured` saat pelatihan regresi.
 
-### Perbandingan Head-to-Head (Holdout Test — 23.772 Sampel)
+### Perbandingan Head-to-Head — 3 Skenario Uji (Holdout Test: `23.772` Open / `11.889` Closed Fire-Only)
 
-| Pendekatan | Model Terbaik | Cls ROC-AUC | Cls F1 (`tau_youden`/0.5) | Night PR-AUC | Fire-Only RMSLE | E2E RMSLE (Direct) | E2E RMSLE (Gated) | E2E Spearman $\rho$ |
+| Pendekatan | Model Terbaik | Comp 1: Bebas (Open E2E RMSLE) | Comp 1: Open Spearman $\rho$ | Comp 2: Tertutup (Closed Fire-Only RMSLE) | Comp 2: Closed MdAE (MW) | Comp 3: Cls ROC-AUC | Comp 3: Cls F1 | Comp 3: Night PR-AUC |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Two-Stage Hurdle (Baseline)** | Extra Trees $\rightarrow$ Extra Trees | **0.7359** | **0.6888** | 0.4783 | **0.7507** | 1.7590 | 1.7590 | 0.3659 |
-| **Direct Reg (`zero_inflated_frp`)** | Random Forest ($\tau=3.18\text{ MW}$) | 0.7303 | 0.6852 | **0.4838** | 1.4613 | **1.4253** | **1.5599** | **0.4226** |
-| **Direct Reg (`raw_frp`)** | Random Forest ($\tau=10.00\text{ MW}$) | 0.7140 | 0.6868 | 0.4830 | 0.8233 | 1.7202 | 1.6755 | 0.4133 |
+| **Two-Stage Hurdle (Baseline)** | Extra Trees $\rightarrow$ Extra Trees | 1.7590 | 0.3659 | **0.7294** | 7.450 | **0.7359** | **0.6888** | 0.4783 |
+| **Direct Reg (`zero_inflated_frp`)** | Random Forest ($\tau=3.18\text{ MW}$) | **1.4253** | **0.4226** | 1.4613 | 10.583 | 0.7303 | 0.6852 | **0.4838** |
+| **Direct Reg (`raw_frp`)** | Random Forest ($\tau=10.00\text{ MW}$) | 1.6755 *(gated)* | 0.3829 | 0.8233 | **6.151** | 0.7140 | 0.6868 | 0.4830 |
 
-> **Temuan Kunci:**
-> - **Keputusan kebakaran dari FRP terprediksi sangat kompetitif:** `zero_inflated_frp` meraih **ROC-AUC = `0.7303`** (hanya terpaut `0.0056` dari Two-Stage Stage 1) dan **Night PR-AUC = `0.4838`** (sedikit lebih tinggi dari Two-Stage `0.4783`).
-> - **Trade-off Regresi E2E vs Fire-Only:** Direct Regression (`zero_inflated_frp`) menurunkan **E2E RMSLE hingga ~19%** (`1.4253` vs `1.7590`) karena tidak mengalami penalti *hard routing* dari kesalahan Stage 1, namun Two-Stage Stage 2 tetap jauh lebih akurat untuk estimasi intensitas kebakaran murni (**Fire-Only RMSLE `0.7507`** vs `1.4613`) karena bebas dari *shrinkage bias* menuju 0 MW.
+> **Temuan Kunci (3 Perbandingan):**
+> 1. **Perbandingan Bebas (Open End-to-End, seluruh `23.772` baris):** Direct Regression (`zero_inflated_frp`) menurunkan **E2E RMSLE hingga ~19%** (`1.4253` vs `1.7590` Two-Stage) karena tidak terkena penalti *hard routing* dari kesalahan Stage 1.
+> 2. **Perbandingan Tertutup (Closed Fire-Only, 100% dijamin `occured == 1` — `11.889` baris):** Regressor Two-Stage yang langsung memprediksi tanpa Stage 1 unggul jauh (**RMSLE `0.7294`** vs `1.4613` pada `zero_inflated_frp` dan `0.8233` pada `raw_frp`) karena dilatih murni pada sampel kebakaran tanpa *shrinkage bias* menuju 0 MW.
+> 3. **Keputusan Kebakaran (`occured` — Direct FRP vs Stage 1 Classification):** Thresholding dari `zero_inflated_frp` meraih **ROC-AUC = `0.7303`** (hanya terpaut `0.0056` dari Stage 1 Extra Trees `0.7359`) dan **Night PR-AUC = `0.4838`** (sedikit mengungguli Two-Stage `0.4783`).
 
 ![Perbandingan Head-to-Head Direct Regression vs Two-Stage](outputs/figures/direct_reg_vs_twostage_comparison.png)
 

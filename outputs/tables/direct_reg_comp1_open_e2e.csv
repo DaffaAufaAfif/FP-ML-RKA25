@@ -1,0 +1,26 @@
+Model,Model_Key,Approach,RMSLE_Open_E2E,MAE_Open_MW,MdAE_Open_MW,Spearman_Open
+Linear Regression (Ridge),ridge,Two-Stage (Cls -> Reg),1.84,14.506,9.289,0.3063
+Linear Regression (Ridge),ridge,Direct (zero_inflated_frp) - Direct,1.4681,13.19,4.72,0.3523
+Linear Regression (Ridge),ridge,Direct (zero_inflated_frp) - Gated,1.5916,13.079,4.855,0.3215
+Linear Regression (Ridge),ridge,Direct (raw_frp) - Direct,1.7441,14.02,9.232,0.346
+Linear Regression (Ridge),ridge,Direct (raw_frp) - Gated,1.7311,13.426,8.883,0.3204
+Random Forest,random_forest,Two-Stage (Cls -> Reg),1.7592,13.803,8.02,0.3673
+Random Forest,random_forest,Direct (zero_inflated_frp) - Direct,1.4253,12.847,4.579,0.4226
+Random Forest,random_forest,Direct (zero_inflated_frp) - Gated,1.5599,12.705,4.763,0.3872
+Random Forest,random_forest,Direct (raw_frp) - Direct,1.7202,13.699,8.73,0.4133
+Random Forest,random_forest,Direct (raw_frp) - Gated,1.6755,12.951,7.67,0.3829
+Extra Trees,extra_trees,Two-Stage (Cls -> Reg),1.759,13.763,7.921,0.3659
+Extra Trees,extra_trees,Direct (zero_inflated_frp) - Direct,1.4291,12.932,4.558,0.418
+Extra Trees,extra_trees,Direct (zero_inflated_frp) - Gated,1.5675,12.784,4.729,0.3808
+Extra Trees,extra_trees,Direct (raw_frp) - Direct,1.7234,13.713,8.994,0.4073
+Extra Trees,extra_trees,Direct (raw_frp) - Gated,1.6781,12.942,7.551,0.3766
+XGBoost,xgboost,Two-Stage (Cls -> Reg),1.7818,14.079,8.591,0.3528
+XGBoost,xgboost,Direct (zero_inflated_frp) - Direct,1.4358,12.962,4.711,0.4066
+XGBoost,xgboost,Direct (zero_inflated_frp) - Gated,1.56,12.835,4.88,0.3741
+XGBoost,xgboost,Direct (raw_frp) - Direct,1.7229,13.802,8.741,0.397
+XGBoost,xgboost,Direct (raw_frp) - Gated,1.6922,13.152,8.243,0.3677
+LightGBM,lightgbm,Two-Stage (Cls -> Reg),1.7673,13.922,8.288,0.361
+LightGBM,lightgbm,Direct (zero_inflated_frp) - Direct,1.4306,12.918,4.704,0.4165
+LightGBM,lightgbm,Direct (zero_inflated_frp) - Gated,1.5374,12.787,4.829,0.3881
+LightGBM,lightgbm,Direct (raw_frp) - Direct,1.7188,13.751,8.682,0.4058
+LightGBM,lightgbm,Direct (raw_frp) - Gated,1.6881,13.052,7.825,0.3735
