@@ -18,6 +18,7 @@ Sistem prediksi dua tahap berbasis data lingkungan dan meteorologi global untuk 
 
 ## Daftar Isi
 
+- [Latar Belakang & Alasan Pemilihan Two-Stage](#latar-belakang--alasan-pemilihan-two-stage)
 - [Ringkasan Hasil Utama](#ringkasan-hasil-utama)
 - [Problem Definition & Arsitektur Sistem](#problem-definition--arsitektur-sistem)
 - [Dataset & Fitur](#dataset--fitur)
@@ -27,6 +28,18 @@ Sistem prediksi dua tahap berbasis data lingkungan dan meteorologi global untuk 
 - [Struktur Proyek](#struktur-proyek)
 - [Instalasi & Cara Menjalankan](#instalasi--cara-menjalankan)
 - [Tim Pengembang — Peran & Tanggung Jawab](#tim-pengembang--peran--tanggung-jawab)
+
+---
+
+## Latar Belakang & Alasan Pemilihan Two-Stage
+
+Proyek ini menggunakan dataset [**Wildfire Prediction**](https://www.kaggle.com/datasets/vijayaragulvr/wildfire-prediction) dari Kaggle yang merupakan hasil penggabungan data meteorologi/lingkungan (**Open-Meteo / OpenGeo**) dengan data observasi termal satelit (**NASA FIRMS**).
+
+Berdasarkan hasil eksplorasi data awal, ditemukan karakteristik penting bahwa **banyak sampel berlabel `occured = 0` (*tidak terjadi kebakaran hutan terkonfirmasi*) yang tetap memiliki nilai `frp > 0`, bahkan hingga sangat tinggi** (pada 59.406 baris `occured = 0`, nilai `frp` memiliki median `4.92 MW`, rata-rata `9.21 MW`, hingga maksimum `839.94 MW`). Hal ini menunjukkan bahwa adanya pancaran energi termal (*Fire Radiative Power*) belum tentu merepresentasikan kejadian kebakaran hutan terkonfirmasi.
+
+Kondisi tersebut melatarbelakangi keputusan tim untuk mengadopsi arsitektur **Two-Stage Hurdle**:
+1. **Stage 1 (Classification — `occured`):** memisahkan terlebih dahulu apakah suatu kondisi lingkungan dan meteorologi mengindikasikan kejadian kebakaran hutan terkonfirmasi (`1`) atau bukan (`0`).
+2. **Stage 2 (Regression — `frp`):** memfokuskan pelatihan model regresi **secara khusus pada kasus kebakaran terkonfirmasi (`occured = 1`)**, sehingga estimasi intensitas energi kebakaran tidak terkontaminasi oleh anomali termal pada kelas `occured = 0`.
 
 ---
 
@@ -183,32 +196,6 @@ Lima keluarga algoritma dibandingkan menggunakan dataset, pembagian data, dan me
 ![Matriks RMSLE End-to-End](outputs/figures/scenario8_e2e_matrix_heatmap.png)
 
 </details>
-
----
-
-## Eksperimen Tambahan (Ablation Arsitektur): 1-Stage Direct Regression
-
-Eksperimen ini menguji hipotesis **langsung skip ke regresi**: alih-alih memisahkan Stage 1 (Klasifikasi) dan Stage 2 (Regresi), satu model regresi dilatih pada seluruh data untuk langsung memprediksi `frp` (MW), lalu keputusan kebakaran (`occured` 0/1) diambil melalui *thresholding* $\widehat{\text{FRP}} \ge \tau_{\text{FRP}}$ (dengan $\tau_{\text{FRP}}$ dioptimasi murni pada prediksi 5-Fold OOF).
-
-- **Implementasi:** [`src/direct_regression.py`](src/direct_regression.py) & [`notebooks/X_Direct_Regression_Pipeline.ipynb`](notebooks/X_Direct_Regression_Pipeline.ipynb)
-- **Dua Formulasi Target yang Diuji:**
-  1. `zero_inflated_frp`: target `frp` untuk `occured == 1` dan `0.0 MW` untuk `occured == 0` (mengoptimalkan target E2E yang persis sama dengan Two-Stage Pipeline dalam 1 tahap).
-  2. `raw_frp`: target `frp` mentah untuk seluruh baris tanpa menggunakan label `occured` saat pelatihan regresi.
-
-### Perbandingan Head-to-Head — 3 Skenario Uji (Holdout Test: `23.772` Open / `11.889` Closed Fire-Only)
-
-| Pendekatan | Model Terbaik | Comp 1: Bebas (Open E2E RMSLE) | Comp 1: Open Spearman $\rho$ | Comp 2: Tertutup (Closed Fire-Only RMSLE) | Comp 2: Closed MdAE (MW) | Comp 3: Cls ROC-AUC | Comp 3: Cls F1 | Comp 3: Night PR-AUC |
-| :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Two-Stage Hurdle (Baseline)** | Extra Trees $\rightarrow$ Extra Trees | 1.7590 | 0.3659 | **0.7294** | 7.450 | **0.7359** | **0.6888** | 0.4783 |
-| **Direct Reg (`zero_inflated_frp`)** | Random Forest ($\tau=3.18\text{ MW}$) | **1.4253** | **0.4226** | 1.4613 | 10.583 | 0.7303 | 0.6852 | **0.4838** |
-| **Direct Reg (`raw_frp`)** | Random Forest ($\tau=10.00\text{ MW}$) | 1.6755 *(gated)* | 0.3829 | 0.8233 | **6.151** | 0.7140 | 0.6868 | 0.4830 |
-
-> **Temuan Kunci (3 Perbandingan):**
-> 1. **Perbandingan Bebas (Open End-to-End, seluruh `23.772` baris):** Direct Regression (`zero_inflated_frp`) menurunkan **E2E RMSLE hingga ~19%** (`1.4253` vs `1.7590` Two-Stage) karena tidak terkena penalti *hard routing* dari kesalahan Stage 1.
-> 2. **Perbandingan Tertutup (Closed Fire-Only, 100% dijamin `occured == 1` — `11.889` baris):** Regressor Two-Stage yang langsung memprediksi tanpa Stage 1 unggul jauh (**RMSLE `0.7294`** vs `1.4613` pada `zero_inflated_frp` dan `0.8233` pada `raw_frp`) karena dilatih murni pada sampel kebakaran tanpa *shrinkage bias* menuju 0 MW.
-> 3. **Keputusan Kebakaran (`occured` — Direct FRP vs Stage 1 Classification):** Thresholding dari `zero_inflated_frp` meraih **ROC-AUC = `0.7303`** (hanya terpaut `0.0056` dari Stage 1 Extra Trees `0.7359`) dan **Night PR-AUC = `0.4838`** (sedikit mengungguli Two-Stage `0.4783`).
-
-![Perbandingan Head-to-Head Direct Regression vs Two-Stage](outputs/figures/direct_reg_vs_twostage_comparison.png)
 
 ---
 
