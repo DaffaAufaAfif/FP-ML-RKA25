@@ -28,21 +28,21 @@
     "alpha": 15.289870680804482,
     "interaction_only": false
   },
-  "smearing_s_hat": 1.4352615956188697,
-  "strat_cv_rmsle_mean": 0.7587867351167803,
-  "strat_cv_rmsle_std": 0.005164079580877317,
+  "smearing_s_hat": 1.43526159561887,
+  "strat_cv_rmsle_mean": 0.7587867351167802,
+  "strat_cv_rmsle_std": 0.005164079580877172,
   "spatial_cv_rmsle_mean": 0.7636928274966628,
-  "spatial_cv_rmsle_std": 0.002913326468122636,
+  "spatial_cv_rmsle_std": 0.002913326468122582,
   "test_metrics": {
-    "RMSLE": 0.7615290683719323,
-    "MdAE_MW": 7.916072892685844,
-    "MAE_MW_med": 17.862124282469917,
-    "MAE_MW_smear": 20.726293805790004,
+    "RMSLE": 0.7615290683719326,
+    "MdAE_MW": 7.9160728926857855,
+    "MAE_MW_med": 17.86212428246992,
+    "MAE_MW_smear": 20.726293805790014,
     "Spearman_rho": 0.22692967362456384,
-    "R2_log1p": 0.07064134182472881,
-    "RMSE_MW_diag": 39.83333550576235,
-    "Fit_Time_s": 0.349,
-    "Inf_Latency_ms_1k": 2.869
+    "R2_log1p": 0.07064134182472814,
+    "RMSE_MW_diag": 39.83333550576236,
+    "Fit_Time_s": 0.247,
+    "Inf_Latency_ms_1k": 1.633
   },
   "top5_coef_features": [
     "evapotranspiration_total",

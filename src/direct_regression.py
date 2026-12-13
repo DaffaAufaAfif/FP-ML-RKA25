@@ -53,7 +53,13 @@ from .config import (
     TARGET_CLS,
     TARGET_REG,
 )
-from .preprocessing import build_linear_pipeline, build_tree_pipeline, from_z, to_z
+from .preprocessing import (
+    build_linear_pipeline,
+    build_tree_pipeline,
+    e2e_ground_truth,
+    from_z,
+    to_z,
+)
 
 
 TARGET_MODES = ("zero_inflated_frp", "raw_frp")
@@ -80,6 +86,17 @@ def make_direct_target(df: pd.DataFrame, target_mode: str = "zero_inflated_frp")
         occ = df[TARGET_CLS].to_numpy(dtype=int)
         return np.where(occ == 1, np.maximum(0.0, frp), 0.0)
     raise ValueError(f"target_mode tidak dikenal: {target_mode}. Pilih dari {TARGET_MODES}")
+
+
+def make_e2e_eval_target(df: pd.DataFrame) -> Tuple[np.ndarray, np.ndarray]:
+    """Ground truth E2E untuk evaluasi direct regression.
+
+    Membungkus :func:`src.preprocessing.e2e_ground_truth`: FRP = ``frp`` bila
+    ``occured == 1`` selain itu ``0``, dan mengembalikan ``(y_e2e, valid_mask)``
+    dengan baris anomali ``occured == 1 & frp == 0`` ditandai tidak valid.
+    """
+    return e2e_ground_truth(df[TARGET_CLS], df[TARGET_REG])
+
 
 
 def build_direct_regressor(model_key: str, feature_names: List[str] = FEATURES_BASE) -> Pipeline:

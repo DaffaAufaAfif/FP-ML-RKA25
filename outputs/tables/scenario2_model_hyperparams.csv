@@ -7,5 +7,5 @@ Stage 1 (Cls),LightGBM,LOADED,LGBMClassifier,prep -> model,"colsample_bytree=0.9
 Stage 2 (Reg),Linear Regression (Ridge),LOADED,Ridge,prep -> scaler_in -> expand -> scaler_out -> model,alpha=15.2899
 Stage 2 (Reg),Random Forest,LOADED,RandomForestRegressor,imputer -> model,"max_depth=25, n_estimators=250"
 Stage 2 (Reg),Extra Trees,LOADED,ExtraTreesRegressor,prep -> model,"max_depth=38, n_estimators=400"
-Stage 2 (Reg),XGBoost,LOADED,XGBRegressor,model,"objective=reg:squarederror, colsample_bytree=0.645, learning_rate=0.0212, max_depth=10, n_estimators=334, reg_alpha=0.005, reg_lambda=0.889, subsample=0.8751"
+Stage 2 (Reg),XGBoost,LOADED,XGBRegressor,model,"objective=reg:squarederror, colsample_bytree=0.709, learning_rate=0.0231, max_depth=10, n_estimators=400, reg_alpha=4.9882, reg_lambda=0.1563, subsample=0.8937"
 Stage 2 (Reg),LightGBM,LOADED,LGBMRegressor,prep -> model,"colsample_bytree=0.7534, learning_rate=0.036, max_depth=-1, min_child_samples=102, n_estimators=258, num_leaves=107, objective=huber, reg_alpha=5.5082, reg_lambda=0.5001, subsample=0.9408, alpha=1.88"

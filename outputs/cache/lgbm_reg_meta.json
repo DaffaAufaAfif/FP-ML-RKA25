@@ -25,13 +25,13 @@
   "seed": 42,
   "best_params": {
     "alpha": 1.8799948177616097,
-    "learning_rate": 0.03599263446900446,
+    "learning_rate": 0.03599263446900445,
     "num_leaves": 107,
     "min_child_samples": 102,
-    "subsample": 0.9407584327321221,
-    "colsample_bytree": 0.7533965849002741,
-    "reg_alpha": 5.508211310027819,
-    "reg_lambda": 0.5001173533215343,
+    "subsample": 0.940758432732122,
+    "colsample_bytree": 0.7533965849002743,
+    "reg_alpha": 5.508211310027818,
+    "reg_lambda": 0.5001173533215337,
     "subsample_freq": 1
   },
   "n_estimators": 258,
@@ -48,8 +48,8 @@
     "Spearman_rho": 0.30241477676983164,
     "R2_log1p": 0.12736757468907667,
     "RMSE_MW_diag": 39.006685831727715,
-    "Fit_Time_s": 0.869,
-    "Inf_Latency_ms_1k": 9.588,
+    "Fit_Time_s": 9.897,
+    "Inf_Latency_ms_1k": 8.442,
     "n_estimators": 258
   },
   "top5_shap_features": [

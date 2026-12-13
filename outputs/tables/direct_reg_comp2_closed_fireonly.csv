@@ -3,14 +3,14 @@ Linear Regression (Ridge),ridge,Two-Stage Reg Only (Direct on Fire),0.7615,17.86
 Linear Regression (Ridge),ridge,Direct (zero_inflated_frp),1.5169,23.119,10.817,0.18,-2.6875
 Linear Regression (Ridge),ridge,Direct (raw_frp),0.8762,18.281,6.323,0.2087,-0.2304
 Random Forest,random_forest,Two-Stage Reg Only (Direct on Fire),0.7317,17.388,7.535,0.3273,0.1421
-Random Forest,random_forest,Direct (zero_inflated_frp),1.4613,22.452,10.583,0.2384,-2.4219
-Random Forest,random_forest,Direct (raw_frp),0.8233,17.699,6.151,0.3118,-0.0864
+Random Forest,random_forest,Direct (zero_inflated_frp),1.4608,22.44,10.639,0.2334,-2.4198
+Random Forest,random_forest,Direct (raw_frp),0.8232,17.698,6.138,0.312,-0.0861
 Extra Trees,extra_trees,Two-Stage Reg Only (Direct on Fire),0.7294,17.297,7.45,0.3303,0.1474
-Extra Trees,extra_trees,Direct (zero_inflated_frp),1.4705,22.692,10.672,0.2308,-2.4652
-Extra Trees,extra_trees,Direct (raw_frp),0.8323,17.781,6.038,0.2988,-0.1102
-XGBoost,xgboost,Two-Stage Reg Only (Direct on Fire),0.735,17.42,7.522,0.3093,0.1343
-XGBoost,xgboost,Direct (zero_inflated_frp),1.4747,22.707,10.627,0.2366,-2.4853
-XGBoost,xgboost,Direct (raw_frp),0.8377,17.918,6.385,0.2907,-0.1246
+Extra Trees,extra_trees,Direct (zero_inflated_frp),1.4721,22.716,10.671,0.2282,-2.473
+Extra Trees,extra_trees,Direct (raw_frp),0.8321,17.778,6.043,0.2994,-0.1097
+XGBoost,xgboost,Two-Stage Reg Only (Direct on Fire),0.7345,17.412,7.52,0.3117,0.1355
+XGBoost,xgboost,Direct (zero_inflated_frp),1.4753,22.715,10.661,0.2396,-2.4879
+XGBoost,xgboost,Direct (raw_frp),0.8381,17.906,6.365,0.2882,-0.1255
 LightGBM,lightgbm,Two-Stage Reg Only (Direct on Fire),0.7379,17.473,7.534,0.3024,0.1274
 LightGBM,lightgbm,Direct (zero_inflated_frp),1.4709,22.627,10.597,0.2398,-2.4672
 LightGBM,lightgbm,Direct (raw_frp),0.8329,17.849,6.335,0.2996,-0.1118

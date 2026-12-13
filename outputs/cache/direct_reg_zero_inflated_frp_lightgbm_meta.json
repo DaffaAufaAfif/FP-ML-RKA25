@@ -1,7 +1,7 @@
 {
   "model_key": "lightgbm",
   "target_mode": "zero_inflated_frp",
-  "train_seconds": 12.31,
+  "train_seconds": 102.8,
   "oof_fold_rmsle": [
     1.4378,
     1.4329,
