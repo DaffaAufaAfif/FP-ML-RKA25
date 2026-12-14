@@ -24,44 +24,44 @@
   ],
   "seed": 42,
   "best_params": {
-    "learning_rate": 0.021243555714257758,
+    "learning_rate": 0.023084401850505153,
     "max_depth": 10,
-    "min_child_weight": 9.373829760209418,
-    "subsample": 0.8750854500540797,
-    "colsample_bytree": 0.644994341667678,
-    "gamma": 0.08113956200328493,
-    "reg_alpha": 0.00499989307623667,
-    "reg_lambda": 0.8889684333228084
+    "min_child_weight": 19.99663093928653,
+    "subsample": 0.8937481274593829,
+    "colsample_bytree": 0.7089959090179675,
+    "gamma": 0.027521644930888073,
+    "reg_alpha": 4.988233236052627,
+    "reg_lambda": 0.15632206616034283
   },
-  "n_estimators": 334,
-  "smearing_s_hat": 1.390097855378753,
-  "strat_cv_rmsle_mean": 0.734303523528364,
-  "strat_cv_rmsle_std": 0.004276249303874958,
-  "spatial_cv_rmsle_mean": 0.7536338684136323,
-  "spatial_cv_rmsle_std": 0.004326286250064191,
+  "n_estimators": 400,
+  "smearing_s_hat": 1.3915051242753478,
+  "strat_cv_rmsle_mean": 0.7345807617126573,
+  "strat_cv_rmsle_std": 0.00404157640715353,
+  "spatial_cv_rmsle_mean": 0.7529054417198309,
+  "spatial_cv_rmsle_std": 0.004442897238508328,
   "test_metrics": {
-    "RMSLE": 0.7350014126937712,
-    "MdAE_MW": 7.522417282591218,
-    "MAE_MW_med": 17.41955503786732,
-    "MAE_MW_smear": 19.803557129519863,
-    "Spearman_rho": 0.309345146969132,
-    "R2_log1p": 0.13426151063725011,
-    "RMSE_MW_diag": 38.708920442195776
+    "RMSLE": 0.7344962150963551,
+    "MdAE_MW": 7.520089822573842,
+    "MAE_MW_med": 17.412004647899987,
+    "MAE_MW_smear": 19.805076013792842,
+    "Spearman_rho": 0.31168909180893756,
+    "R2_log1p": 0.13545121908174063,
+    "RMSE_MW_diag": 38.746516324315756
   },
   "baseline_test_metrics": {
-    "RMSLE": 0.7415964072237252,
-    "MdAE_MW": 7.626322323134287,
-    "MAE_MW_med": 17.545104379619083,
-    "MAE_MW_smear": 20.01880230239732,
-    "Spearman_rho": 0.29079733220020004,
-    "R2_log1p": 0.11865567455564907,
-    "RMSE_MW_diag": 38.8941965300584
+    "RMSLE": 0.7410078249817167,
+    "MdAE_MW": 7.598863023269496,
+    "MAE_MW_med": 17.526922714737726,
+    "MAE_MW_smear": 20.00019132930903,
+    "Spearman_rho": 0.2917367387693002,
+    "R2_log1p": 0.12005411111380615,
+    "RMSE_MW_diag": 38.86992572775976
   },
   "top5_shap_features": [
     "lat",
     "lon",
     "pressure_mean",
     "daynight_N",
-    "wind_direction_mean"
+    "fire_weather_index"
   ]
 }

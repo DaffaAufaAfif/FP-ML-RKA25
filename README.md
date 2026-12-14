@@ -46,9 +46,11 @@ Kondisi tersebut melatarbelakangi keputusan tim untuk mengadopsi arsitektur **Tw
 ## Ringkasan Hasil Utama
 
 > **Model terbaik saat ini (berdasarkan evaluasi holdout test 20% — 23.772 sampel pada `X_Final_two_stage_pipeline.ipynb`):**
-> - **Stage 1 — Classification (`occured`):** **LightGBM** meraih **ROC-AUC = `0.7282`** (`PR-AUC = 0.6983`, `F1 = 0.6881`, `F2 = 0.7198` pada threshold default `0.50`, serta `Recall = 98.21%` pada `tau_f2 = 0.175`).
-> - **Stage 2 — Regression (`frp`, MW):** **LightGBM** meraih **RMSLE = `0.7611`** (`MdAE = 8.354 MW`, `Spearman ρ = 0.3038`, `R² log1p = 0.1235`).
-> - **End-to-End Two-Stage Pipeline:** Kombinasi **LightGBM $\rightarrow$ LightGBM** menghasilkan **RMSLE End-to-End terendah = `1.7673`** (`MdAE = 8.288 MW`, `Spearman ρ = 0.3610`), mengungguli seluruh pasangan model lain pada matriks `Stage 1 × Stage 2`.
+> - **Stage 1 — Classification (`occured`):** **Extra Trees** meraih **ROC-AUC = `0.7359`** (`PR-AUC = 0.7088`, `F1 = 0.6888`, `F2 = 0.7166` pada threshold default `0.50`, serta `Recall = 98.20%` pada `tau_f2 = 0.190`).
+> - **Stage 2 — Regression (`frp`, MW):** **Extra Trees** meraih **RMSLE = `0.7507`** (`MdAE = 8.113 MW`, `Spearman ρ = 0.3383`, `R² log1p = 0.1476`).
+> - **End-to-End Two-Stage Pipeline:** Kombinasi **Random Forest $\rightarrow$ Extra Trees** menghasilkan **RMSLE End-to-End terendah = `1.7573`** (`MdAE = 7.956 MW`, `Spearman ρ = 0.3668`), mengungguli seluruh pasangan model lain pada matriks `Stage 1 × Stage 2`. Pada pasangan model terbaik per tahap, **Extra Trees $\rightarrow$ Extra Trees** menghasilkan `RMSLE = 1.7575`.
+>
+> **Definisi End-to-End (E2E):** `FRP = frp` bila `occured = 1`, selain itu `0 MW`; baris anomali `occured = 1 & frp = 0` dikeluarkan dari seluruh metrik E2E (lihat `e2e_ground_truth` di `src/preprocessing.py`).
 
 ---
 
@@ -148,6 +150,7 @@ Lima keluarga algoritma dibandingkan menggunakan dataset, pembagian data, dan me
 - **Stage 2 (Regression):**
   - **Primary Metric:** **RMSLE** (adil untuk rentang FRP `0.2–1.056 MW` dengan *skew* `+4.98` dan tidak didominasi *megafire*).
   - **Secondary Metrics:** MdAE (MW), MAE (MW), Spearman $\rho$, dan $R^2$ (`log1p`).
+- **End-to-End (E2E):** Target E2E didefinisikan seragam melalui `e2e_ground_truth` di `src/preprocessing.py`: `FRP = frp` bila `occured == 1`, selain itu `0 MW`. Baris anomali `occured == 1 & frp == 0` dikeluarkan dari metrik E2E. Metrik utama: RMSLE E2E; sekunder: MAE/MdAE (MW) dan Spearman $\rho$.
 
 ---
 
@@ -157,31 +160,45 @@ Lima keluarga algoritma dibandingkan menggunakan dataset, pembagian data, dan me
 
 | Model | Status | ROC-AUC | PR-AUC | Accuracy | F1 | F2 | Brier | Night PR-AUC |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **LightGBM** | Loaded | **0.7282** | **0.6983** | **0.6632** | **0.6881** | 0.7198 | **0.2077** | **0.4467** |
-| **XGBoost** | Loaded | 0.7202 | 0.6899 | 0.6569 | 0.6853 | **0.7209** | 0.2099 | 0.4389 |
+| **Extra Trees** | Loaded | **0.7359** | **0.7088** | **0.6672** | 0.6888 | 0.7166 | **0.2057** | **0.4783** |
+| **Random Forest** | Loaded | 0.7342 | 0.7070 | 0.6671 | 0.6900 | 0.7195 | 0.2062 | 0.4702 |
+| **LightGBM** | Loaded | 0.7282 | 0.6983 | 0.6632 | 0.6881 | 0.7198 | 0.2077 | 0.4467 |
+| **XGBoost** | Loaded | 0.7274 | 0.6972 | 0.6635 | **0.6907** | **0.7257** | 0.2079 | 0.4624 |
 | **Logistic Regression** | Loaded | 0.6942 | 0.6639 | 0.6373 | 0.6682 | 0.7039 | 0.2175 | 0.2824 |
-| **Random Forest** | *Pending `.joblib`* | — | — | — | — | — | — | — |
-| **Extra Trees** | *Pending `.joblib`* | — | — | — | — | — | — | — |
 
-### Perbandingan Stage 2 — Regression (Routed oleh Best Stage 1: LightGBM)
+### Perbandingan Stage 2 — Regression (Routed oleh Best Stage 1: Extra Trees)
 
-> Routing oleh **LightGBM** (`threshold = 0.50`): **9.996 baris (42.05%)** ditandai `0` (langsung `FRP = 0.0 MW`), dan **13.776 baris (57.95%)** ditandai `1` (masuk ke Stage 2).
+> Routing oleh **Extra Trees** (`threshold = 0.50`): **10.239 baris (43.07%)** ditandai `0` (langsung `FRP = 0.0 MW`), dan **13.533 baris (56.93%)** ditandai `1` (masuk ke Stage 2).
 
 | Model | Status | RMSLE (Stage 2) | MdAE (MW) | MAE (MW) | Spearman $\rho$ | $R^2$ (`log1p`) | RMSLE (E2E) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **LightGBM** | Loaded | **0.7611** | **8.354** | **19.217** | **0.3038** | **0.1235** | **1.7673** |
-| **XGBoost** | Loaded | 0.7647 | 8.428 | 19.274 | 0.2894 | 0.1154 | 1.7688 |
-| **Linear Regression (Ridge)** | Loaded | 0.7872 | 8.700 | 19.637 | 0.2105 | 0.0626 | 1.7718 |
-| **Random Forest** | *Pending `.joblib`* | — | — | — | — | — | — |
-| **Extra Trees** | *Pending `.joblib`* | — | — | — | — | — | — |
+| **Extra Trees** | Loaded | **0.7507** | **8.113** | **18.884** | **0.3383** | **0.1476** | **1.7575** |
+| **Random Forest** | Loaded | 0.7525 | 8.138 | 18.966 | 0.3382 | 0.1437 | 1.7576 |
+| **XGBoost** | Loaded | 0.7571 | 8.195 | 19.040 | 0.3162 | 0.1331 | 1.7579 |
+| **LightGBM** | Loaded | 0.7608 | 8.237 | 19.112 | 0.3069 | 0.1245 | 1.7584 |
+| **Linear Regression (Ridge)** | Loaded | 0.7864 | 8.627 | 19.529 | 0.2170 | 0.0648 | 1.7643 |
 
-### Efek 3 Mode Threshold (`default_0.5`, `tau_f1`, `tau_f2`) — Best Stage 1 (LightGBM)
+### Efek 3 Mode Threshold (`default_0.5`, `tau_f1`, `tau_f2`) — Best Stage 1 (Extra Trees)
 
-| Mode Threshold | Nilai $\tau$ | Pred `0` (Skip S2) | Pred `1` (Masuk S2) | Precision | Recall | F1 | F2 | RMSLE E2E (+LightGBM) |
+| Mode Threshold | Nilai $\tau$ | Pred `0` (Skip S2) | Pred `1` (Masuk S2) | Precision | Recall | F1 | F2 | RMSLE E2E (+Extra Trees) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **`default_0.5`** | `0.500` | 9.996 (42.05%) | 13.776 (57.95%) | **0.6410** | 0.7426 | 0.6881 | 0.7198 | **1.7673** |
-| **`tau_f1`** | `0.350` | 4.937 (20.77%) | 18.835 (79.23%) | 0.5877 | 0.9310 | **0.7206** | 0.8336 | 1.8195 |
-| **`tau_f2`** | `0.175` | 2.679 (11.27%) | 21.093 (88.73%) | 0.5536 | **0.9821** | 0.7081 | **0.8504** | 1.9115 |
+| **`default_0.5`** | `0.500` | 10.239 (43.07%) | 13.533 (56.93%) | **0.6470** | 0.7364 | 0.6888 | 0.7166 | **1.7575** |
+| **`tau_f1`** | `0.380` | 5.359 (22.54%) | 18.413 (77.46%) | 0.5926 | 0.9177 | **0.7202** | 0.8270 | 1.8090 |
+| **`tau_f2`** | `0.190` | 2.742 (11.53%) | 21.030 (88.47%) | 0.5552 | **0.9820** | 0.7094 | **0.8511** | 1.9078 |
+
+### Perbandingan Two-Stage Hurdle vs Direct Regression
+
+> Dibandingkan pada holdout test yang sama (`outputs/tables/direct_reg_vs_twostage_comparison.csv`). Model terbaik per pendekatan: Two-Stage **Extra Trees $\rightarrow$ Extra Trees**, Direct `zero_inflated_frp` **Random Forest**, Direct `raw_frp` **Random Forest**. Angka ditulis apa adanya sesuai metrik yang lebih unggul; tidak ada pendekatan yang menang di semua metrik.
+
+| Metrik | Two-Stage Hurdle | Direct (`zero_inflated_frp`) | Direct (`raw_frp`) | Unggul |
+| :--- | :---: | :---: | :---: | :--- |
+| Comp1 — Open E2E RMSLE | 1.7575 | **1.4241** | 1.6742 | Direct `zero_inflated_frp` |
+| Comp1 — Open Spearman $\rho$ | 0.3668 | **0.4233** | 0.3789 | Direct `zero_inflated_frp` |
+| Comp2 — Closed (fire-only) RMSLE | **0.7294** | 1.4608 | 0.8232 | Two-Stage Hurdle |
+| Comp2 — Closed (fire-only) MdAE (MW) | 7.450 | 10.639 | **6.138** | Direct `raw_frp` |
+| Comp3 — Classification ROC-AUC | **0.7359** | 0.7310 | 0.7141 | Two-Stage Hurdle |
+| Comp3 — Classification F1 | 0.6888 | **0.6916** | 0.6839 | Direct `zero_inflated_frp` |
+| Comp3 — Night PR-AUC | 0.4783 | **0.4851** | 0.4839 | Direct `zero_inflated_frp` |
 
 <details>
 <summary><b>Lihat Grafik Perbandingan Model (Stage 1, Stage 2, dan Matriks End-to-End)</b></summary>
@@ -211,7 +228,8 @@ FP-ML-RKA25/
 │       └── split_indices.json                    # Indeks split & 5-fold CV deterministik
 ├── src/
 │   ├── config.py                                 # Path global, seed, fitur, target
-│   ├── preprocessing.py                          # Geo-grid, wind cyclic, split, transformasi log1p
+│   ├── preprocessing.py                          # Geo-grid, wind cyclic, split, log1p, ground truth E2E
+│   ├── direct_regression.py                      # Direct regression FRP + target evaluasi E2E bersama
 │   └── viz.py                                    # Helper visualisasi & penyimpanan tabel/grafik
 ├── notebooks/
 │   ├── 01_eda.ipynb                              # Exploratory Data Analysis
@@ -226,7 +244,8 @@ FP-ML-RKA25/
 │   ├── regression_ExtraTrees.ipynb               # Stage 2: Extra Trees
 │   ├── regression_XGBoost.ipynb                  # Stage 2: XGBoost
 │   ├── regression_LightGBM.ipynb                 # Stage 2: LightGBM
-│   └── X_Final_two_stage_pipeline.ipynb          # Pipeline gabungan + evaluasi 8 skenario
+│   ├── X_Final_two_stage_pipeline.ipynb          # Pipeline gabungan + evaluasi 8 skenario
+│   └── X_Direct_Regression_Pipeline.ipynb        # Baseline direct regression vs two-stage
 ├── outputs/
 │   ├── model/ & models/                          # Model terlatih (.joblib)
 │   ├── cache/                                    # Metadata threshold & cache OOF (.json, .npz)

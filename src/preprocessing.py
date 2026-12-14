@@ -173,6 +173,33 @@ def from_z(z):
 
 
 # ---------------------------------------------------------------------------
+# Ground truth End-to-End
+# ---------------------------------------------------------------------------
+def e2e_ground_truth(
+    occured, frp
+) -> Tuple[np.ndarray, np.ndarray]:
+    """Ground truth End-to-End (E2E) untuk seluruh baris.
+
+    Definisi: FRP = ``frp`` jika ``occured == 1``, selain itu ``0.0`` MW.
+    Baris anomali (``occured == 1`` dan ``frp == 0``) dikeluarkan dari metrik
+    E2E, sehingga dikembalikan sebagai ``valid_mask == False``.
+
+    Returns
+    -------
+    y_e2e : np.ndarray
+        Target E2E (MW) untuk setiap baris (baris anomali tetap bernilai 0).
+    valid_mask : np.ndarray
+        Boolean mask; gunakan untuk memfilter ``y_e2e`` dan prediksi sebelum
+        menghitung metrik E2E.
+    """
+    occ = np.asarray(occured, dtype=int)
+    f = np.maximum(0.0, np.asarray(frp, dtype=float))
+    y_e2e = np.where(occ == 1, f, 0.0)
+    valid_mask = ~((occ == 1) & (f == 0))
+    return y_e2e, valid_mask
+
+
+# ---------------------------------------------------------------------------
 # Persist split
 # ---------------------------------------------------------------------------
 def build_and_save(df: pd.DataFrame) -> Dict[str, object]:

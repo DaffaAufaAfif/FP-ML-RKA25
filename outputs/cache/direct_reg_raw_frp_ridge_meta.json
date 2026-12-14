@@ -1,7 +1,7 @@
 {
   "model_key": "ridge",
   "target_mode": "raw_frp",
-  "train_seconds": 2.33,
+  "train_seconds": 7.64,
   "oof_fold_rmsle": [
     0.834,
     0.831,

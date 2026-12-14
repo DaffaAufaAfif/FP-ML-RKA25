@@ -1,28 +1,28 @@
 {
   "model_key": "random_forest",
   "target_mode": "zero_inflated_frp",
-  "train_seconds": 36.47,
+  "train_seconds": 47.99,
   "oof_fold_rmsle": [
-    1.4319,
-    1.4295,
-    1.4236,
-    1.4286,
-    1.4245
+    1.4312,
+    1.429,
+    1.424,
+    1.4271,
+    1.4252
   ],
-  "oof_rmsle_mean": 1.4276,
-  "oof_rmsle_std": 0.0031,
+  "oof_rmsle_mean": 1.4273,
+  "oof_rmsle_std": 0.0026,
   "oof_reg_metrics": {
-    "RMSLE": 1.4276,
-    "MAE_MW": 12.9155,
-    "MdAE_MW": 4.6416,
-    "Spearman_rho": 0.4208,
-    "R2_log1p": 0.1883
+    "RMSLE": 1.4273,
+    "MAE_MW": 12.9126,
+    "MdAE_MW": 4.6441,
+    "Spearman_rho": 0.4211,
+    "R2_log1p": 0.1886
   },
-  "oof_roc_auc": 0.7282,
-  "oof_pr_auc": 0.7008,
+  "oof_roc_auc": 0.7284,
+  "oof_pr_auc": 0.7012,
   "thresholds_mw": {
-    "tau_youden": 3.1756,
-    "tau_f1": 1.8743,
-    "tau_f2": 0.8075
+    "tau_youden": 3.0796,
+    "tau_f1": 1.7621,
+    "tau_f2": 0.8346
   }
 }

@@ -1,7 +1,7 @@
 {
   "model_key": "extra_trees",
   "target_mode": "raw_frp",
-  "train_seconds": 11.74,
+  "train_seconds": 19.43,
   "oof_fold_rmsle": [
     0.8034,
     0.8006,
@@ -13,16 +13,16 @@
   "oof_rmsle_std": 0.0018,
   "oof_reg_metrics": {
     "RMSLE": 0.8031,
-    "MAE_MW": 12.5351,
-    "MdAE_MW": 5.136,
-    "Spearman_rho": 0.5222,
+    "MAE_MW": 12.5354,
+    "MdAE_MW": 5.1398,
+    "Spearman_rho": 0.5221,
     "R2_log1p": 0.3373
   },
-  "oof_roc_auc": 0.7104,
-  "oof_pr_auc": 0.6783,
+  "oof_roc_auc": 0.7103,
+  "oof_pr_auc": 0.6782,
   "thresholds_mw": {
-    "tau_youden": 10.245,
-    "tau_f1": 8.2593,
-    "tau_f2": 3.3916
+    "tau_youden": 10.2288,
+    "tau_f1": 8.2591,
+    "tau_f2": 3.3939
   }
 }
