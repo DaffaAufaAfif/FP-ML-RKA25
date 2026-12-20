@@ -148,7 +148,7 @@ Lima keluarga algoritma dibandingkan menggunakan dataset, pembagian data, dan me
   - **Primary Metric:** **ROC-AUC** (independen terhadap threshold dan adil untuk kelas seimbang).
   - **Secondary Metrics:** PR-AUC, F1 & F2-score, Precision, Recall, Brier Score, Log-Loss, dan Nighttime PR-AUC.
 - **Stage 2 (Regression):**
-  - **Primary Metric:** **RMSLE** (adil untuk rentang FRP `0.2–1.056 MW` dengan *skew* `+4.98` dan tidak didominasi *megafire*).
+  - **Primary Metric:** **RMSLE** (adil untuk rentang FRP `0.2–1056.15 MW` dengan *skew* `+4.98` dan tidak didominasi *megafire*).
   - **Secondary Metrics:** MdAE (MW), MAE (MW), Spearman $\rho$, dan $R^2$ (`log1p`).
 - **End-to-End (E2E):** Target E2E didefinisikan seragam melalui `e2e_ground_truth` di `src/preprocessing.py`: `FRP = frp` bila `occured == 1`, selain itu `0 MW`. Baris anomali `occured == 1 & frp == 0` dikeluarkan dari metrik E2E. Metrik utama: RMSLE E2E; sekunder: MAE/MdAE (MW) dan Spearman $\rho$.
 
@@ -247,7 +247,6 @@ FP-ML-RKA25/
 │   ├── X_Final_two_stage_pipeline.ipynb          # Pipeline gabungan + evaluasi 8 skenario
 │   └── X_Direct_Regression_Pipeline.ipynb        # Baseline direct regression vs two-stage
 ├── outputs/
-│   ├── model/ & models/                          # Model terlatih (.joblib)
 │   ├── cache/                                    # Metadata threshold & cache OOF (.json, .npz)
 │   ├── figures/                                  # Grafik hasil eksperimen (.png)
 │   └── tables/                                   # Tabel metrik evaluasi (.csv)
